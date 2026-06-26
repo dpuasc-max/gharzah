@@ -1,0 +1,2417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طلبات جاكيتات التخرج – متجر غرزة</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Cormorant+Garamond:wght@400;600;700&display=swap');
+:root{
+  /* ── gharZah Navy Identity ── */
+  --brand:#112B4E;         /* deep navy primary */
+  --brand-dark:#0A1E37;    /* darker navy */
+  --brand-xdark:#060E1C;   /* very deep navy */
+  --brand-light:#1A3D6B;   /* medium navy */
+  --brand-pale:#E5EAF4;    /* pale navy tint */
+
+  /* ── Aliases ── */
+  --accent:var(--brand);
+  --dark:var(--brand-dark);
+  --navy:var(--brand-xdark);
+
+  /* ── Supporting palette ── */
+  --gold:#c9a84c;--gold-l:#f0d080;--gold-pale:#fdf8ec;
+  --white:#fff;--bg:#eef1f7;--border:#c2cfe0;
+  --text:#0e1d2e;--muted:#5a6e84;--radius:12px;
+  --green:#27ae60;--red:#e74c3c;
+  --cream:#ddd5b8;--jnavy:#112B4E;
+  --brand-shadow:rgba(17,43,78,.32);
+  /* Shimmer & glow */
+  --shine:rgba(255,255,255,.08);
+  --glow:0 8px 32px rgba(17,43,78,.40),0 2px 8px rgba(17,43,78,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+button,input,textarea,select{font-family:inherit}
+
+/* ───── SHARED HEADER ───── */
+.app-header{background:linear-gradient(150deg,#060E1C 0%,#112B4E 55%,#1A3D6B 100%);padding:28px 28px 22px;text-align:center;position:relative;overflow:hidden;box-shadow:0 4px 30px rgba(6,14,28,.6)}
+.app-header::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 65% 40%,rgba(201,168,76,.08) 0%,transparent 55%),radial-gradient(ellipse at 20% 80%,rgba(26,61,107,.4) 0%,transparent 50%);pointer-events:none}
+.app-header::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.7) 30%,rgba(255,255,255,.4) 50%,rgba(201,168,76,.7) 70%,transparent);pointer-events:none}
+/* Logo mark */
+.hdr-logo-wrap{position:relative;z-index:1;display:inline-flex;flex-direction:column;align-items:center;gap:6px}
+.hdr-brand-logo{display:flex;align-items:center;justify-content:center;gap:0}
+.hdr-brand-text{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:600;color:#fff;letter-spacing:-.5px;line-height:1;position:relative}
+.hdr-brand-text .brand-z-wrap{position:relative;display:inline-block}
+.hdr-needle{position:absolute;top:-8px;right:-2px;pointer-events:none}
+.hdr-ar-sub{font-family:'Tajawal',sans-serif;font-size:.85rem;font-weight:700;color:rgba(255,255,255,.7);letter-spacing:1px;margin-top:2px}
+.hdr-divider{width:60px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);margin:8px auto}
+.hdr-form-title{font-family:'Tajawal',sans-serif;font-size:.95rem;font-weight:700;color:rgba(255,255,255,.9);letter-spacing:.3px;position:relative;z-index:1}
+.hdr-form-en{font-family:'Tajawal',sans-serif;font-size:.7rem;color:rgba(255,255,255,.45);letter-spacing:2px;text-transform:uppercase;margin-top:2px;position:relative;z-index:1}
+
+/* ───── BILINGUAL TITLE (Arabic right, English left) ───── */
+.bi-title{display:flex;align-items:center;justify-content:space-between;width:100%}
+.bi-title .bi-ar{font-size:.9rem;font-weight:800;color:var(--accent);text-align:right}
+.bi-title .bi-en{font-size:.75rem;font-weight:700;color:var(--muted);text-align:left;letter-spacing:.3px}
+.sec-div{display:flex;align-items:center;gap:10px;margin:22px 0 14px}
+.sec-div .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.sec-div .bi-title{flex:1}
+.sdiv{border:none;border-top:1px solid var(--border)}
+
+/* ── Shimmer animation ── */
+@keyframes shimmerSlide{0%{left:-60%}100%{left:160%}}
+.btn-export-modal{position:relative;overflow:hidden}
+.btn-export-modal::after{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);animation:shimmerSlide 2.5s ease-in-out infinite}
+
+/* Nav */
+.nav-bar{background:linear-gradient(135deg,#060E1C 0%,#0C1E35 100%);border-bottom:1px solid rgba(201,168,76,.25);padding:10px clamp(8px,3vw,18px);position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(6,14,28,.5)}
+
+/* ───── SCREEN 1: START ───── */
+#screen-start{display:block}
+.start-wrap{max-width:520px;margin:0 auto;padding:0 clamp(10px,4vw,20px) 60px}
+.start-card{background:#fff;border-radius:0 0 20px 20px;padding:40px 36px;box-shadow:0 20px 60px rgba(0,0,0,.12);text-align:center}
+.start-title-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:28px}
+.start-label{font-size:1.1rem;font-weight:700;color:var(--accent)}
+.start-sub{font-size:.78rem;color:var(--muted)}
+.count-display{font-size:4rem;font-weight:800;color:var(--accent);line-height:1;margin:12px 0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.count-display span{font-size:1rem;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.slider-wrap{margin:10px 0 28px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:4px;background:linear-gradient(90deg,var(--accent) 1%,var(--border) 1%);outline:none;cursor:pointer;transform:scaleX(-1)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 2px 8px rgba(15,52,96,.35);cursor:pointer}
+.quick-nums{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.qn{padding:7px 14px;border:2px solid var(--border);border-radius:8px;font-family:'Tajawal',sans-serif;font-size:.85rem;font-weight:700;color:var(--muted);background:var(--bg);cursor:pointer;transition:all .2s}
+.qn:hover,.qn.active{border-color:var(--accent);background:var(--accent);color:#fff}
+.btn-start{width:100%;padding:16px;background:linear-gradient(135deg,#112B4E 0%,#1A3D6B 100%);color:#fff;border:none;border-radius:var(--radius);font-family:'Tajawal',sans-serif;font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:0 6px 24px rgba(17,43,78,.45),inset 0 1px 0 rgba(255,255,255,.12);transition:all .25s;position:relative;overflow:hidden}
+.btn-start::after{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn-start:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(17,43,78,.55),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-start:hover::after{left:160%}
+
+/* ───── SCREEN 2: FORMS ───── */
+#screen-forms{display:none}
+.forms-wrap{max-width:760px;margin:0 auto;padding:0 clamp(8px,3vw,18px) 80px}
+
+/* Nav */
+.nav-inner{max-width:760px;margin:0 auto}
+.nav-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;gap:10px}
+.nav-title{font-size:.88rem;font-weight:800;color:var(--gold-l)}
+.nav-top-btns{display:flex;gap:6px}
+.btn-sm{padding:7px 12px;border:none;border-radius:8px;font-family:'Tajawal',sans-serif;font-size:.78rem;font-weight:700;cursor:pointer;transition:all .2s}
+.btn-prev{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2);color:rgba(255,255,255,.85);backdrop-filter:blur(4px)}
+.btn-next{background:linear-gradient(135deg,#1A3D6B,#C9A84C 200%);color:#fff;box-shadow:0 3px 12px rgba(17,43,78,.4),inset 0 1px 0 rgba(255,255,255,.15)}
+.btn-print-all{background:var(--green);color:#fff}
+.btn-prev:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35)}
+.btn-next:hover{box-shadow:0 5px 20px rgba(17,43,78,.5),inset 0 1px 0 rgba(255,255,255,.2);transform:translateY(-1px)}
+.nav-numbers{display:flex;gap:5px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.nav-numbers::-webkit-scrollbar{height:3px}
+.nav-numbers::-webkit-scrollbar-thumb{background:rgba(255,255,255,.2);border-radius:2px}
+.jnum{min-width:36px;height:36px;border-radius:7px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);font-family:'Tajawal',sans-serif;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.7);cursor:pointer;transition:all .2s;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px;flex-shrink:0}
+.jnum .jnum-n{line-height:1;font-size:.75rem}
+.jnum .jdot{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.25)}
+.jnum.done .jdot{background:var(--green)}
+.jnum.partial .jdot{background:var(--gold)}
+.jnum.active{border-color:#112B4E;background:linear-gradient(135deg,#112B4E,#1A3D6B);color:#fff;box-shadow:0 2px 10px rgba(17,43,78,.4)}
+.jnum.active .jdot{background:rgba(255,255,255,.5)}
+.jnum.done:not(.active){border-color:rgba(39,174,96,.5);background:rgba(39,174,96,.15);color:#5fd68a}
+.prog-wrap{margin-top:6px}
+.prog-bar{height:4px;background:rgba(255,255,255,.15);border-radius:2px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:2px;transition:width .4s}
+.prog-text{font-size:.68rem;color:rgba(255,255,255,.5);margin-top:3px;display:flex;justify-content:space-between}
+
+/* Form card */
+.form-card{background:#fff;border-radius:16px;margin-top:18px;overflow:hidden;box-shadow:0 6px 28px rgba(17,43,78,.12),0 1px 4px rgba(17,43,78,.06);border:1px solid rgba(17,43,78,.06)}
+.fc-header{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+.fc-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.5) 50%,transparent)}
+.fc-header .fc-num{font-size:1.4rem;font-weight:800;color:#fff}
+.fc-header .fc-num-en{font-size:.72rem;color:rgba(255,255,255,.5)}
+.fc-status{font-size:.72rem;font-weight:700;background:rgba(255,255,255,.1);padding:5px 12px;border-radius:20px;color:var(--gold-l)}
+.fc-body{padding:clamp(14px,3vw,28px) clamp(14px,4vw,32px)}
+
+/* Field */
+.fg{margin-bottom:18px}
+.lbl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+.lbl .lbl-ar{font-size:.84rem;font-weight:700;color:var(--accent)}
+.lbl .lbl-en{font-size:.78rem;color:#3E5F82;font-weight:800}
+.req{color:#e74694;margin-right:2px}
+.hint{font-size:.7rem;color:var(--muted);margin-top:4px}
+input[type=text],textarea{width:100%;padding:11px 13px;border:2px solid var(--border);border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.92rem;color:var(--text);background:var(--bg);transition:border-color .2s,box-shadow .2s;outline:none;direction:rtl}
+input[type=text]:focus,textarea:focus{border-color:#112B4E;box-shadow:0 0 0 3px rgba(17,43,78,.15);background:#fff}
+textarea{resize:vertical;min-height:64px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+
+/* Radio cards */
+.radio-cards{display:flex;gap:8px;flex-wrap:wrap}
+.rc{flex:1;min-width:90px}
+.rc input{display:none}
+.rc label{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;border:2px solid var(--border);border-radius:10px;cursor:pointer;text-align:center;transition:all .2s;background:var(--bg);font-size:.85rem;font-weight:700;color:var(--text)}
+.rc label .ico{font-size:1.4rem}
+.rc label .sub{font-size:.62rem;color:var(--muted);font-weight:700}
+.rc input:checked+label{border-color:#112B4E;background:#E5EAF4;color:#112B4E;box-shadow:0 3px 12px var(--brand-shadow)}
+
+/* Material */
+.mat-tabs{display:flex;gap:6px}
+.mt{flex:1}
+.mt input{display:none}
+.mt label{display:flex;align-items:center;justify-content:center;gap:4px;padding:10px 4px;border:2px solid var(--border);border-radius:10px;cursor:pointer;font-size:.8rem;font-weight:700;color:var(--muted);background:var(--bg);transition:all .2s;text-align:center;flex-direction:column;gap:3px}
+.mt label .mat-en{font-size:.6rem;font-weight:700;color:var(--muted)}
+.mt input:checked+label{border-color:#112B4E;background:linear-gradient(135deg,#112B4E,#1A3D6B);color:#fff;box-shadow:0 3px 12px rgba(17,43,78,.45),inset 0 1px 0 rgba(255,255,255,.1)}
+.mt input:checked+label .mat-en{color:rgba(255,255,255,.7)}
+
+/* Size */
+.size-grid{display:flex;gap:6px;flex-wrap:wrap}
+.sg input{display:none}
+.sg label{display:flex;align-items:center;justify-content:center;width:52px;height:42px;border:2px solid var(--border);border-radius:8px;cursor:pointer;font-size:.8rem;font-weight:800;color:var(--muted);background:var(--bg);transition:all .2s}
+.sg input:checked+label{border-color:#112B4E;background:linear-gradient(135deg,#112B4E,#1A3D6B);color:#fff;box-shadow:0 2px 10px rgba(17,43,78,.4),inset 0 1px 0 rgba(255,255,255,.1)}
+
+/* Collar */
+.collar-extra{display:none;margin-top:12px}
+.collar-extra.show{display:block}
+
+/* Collar compact inline */
+.collar-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.crc input{display:none}
+.crc label{display:flex;align-items:center;gap:5px;padding:7px 11px;border:2px solid var(--border);border-radius:8px;cursor:pointer;font-size:.78rem;font-weight:700;color:var(--text);background:var(--bg);transition:all .2s;white-space:nowrap}
+.crc label .c-ico{font-size:.95rem}
+.crc label .c-sub{font-size:.6rem;color:var(--muted);font-weight:700;margin-right:3px}
+.crc input:checked+label{border-color:#112B4E;background:#E5EAF4;color:#112B4E;box-shadow:0 2px 8px var(--brand-shadow)}
+.crc input:checked+label .c-sub{color:#112B4E}
+.collar-inputs{display:none;flex:1;min-width:200px;gap:6px}
+.collar-inputs.show{display:flex}
+.collar-inputs input[type=text]{font-size:.78rem;padding:8px 10px;min-width:0;flex:1}
+
+/* Color swatches */
+.color-swatches{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;padding:10px 12px;background:var(--bg);border-radius:8px;border:1px solid var(--border);scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.color-swatches::-webkit-scrollbar{height:4px}
+.color-swatches::-webkit-scrollbar-thumb{background:#c0c8d8;border-radius:4px}
+.csw-lbl{display:block;font-size:.58rem;font-weight:800;color:#8a9ab0;text-transform:uppercase;letter-spacing:.04em;margin-top:7px;margin-bottom:3px}
+.csw{width:26px;height:26px;border-radius:50%;cursor:pointer;border:2px solid rgba(255,255,255,.6);transition:all .15s;flex-shrink:0;position:relative}
+.csw:hover{transform:scale(1.25);z-index:2}
+.csw.active{outline:2px solid #c9a84c;outline-offset:2px;transform:scale(1.15);box-shadow:0 0 8px rgba(201,168,76,.5)}
+
+/* ───── JACKET DIAGRAM v2 — Tabbed ───── */
+.jd2{background:linear-gradient(180deg,#f5f7fb,#eef1f7);border-radius:16px;border:1px solid rgba(17,43,78,.1);overflow:hidden;margin:4px 0 20px;box-shadow:0 4px 24px rgba(17,43,78,.1)}
+.jd2-hdr{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:12px 16px 0;position:relative;overflow:hidden}
+.jd2-hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 75% 40%,rgba(201,168,76,.07),transparent 60%);pointer-events:none}
+.jd2-hdr::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.65) 30%,rgba(255,255,255,.3) 50%,rgba(201,168,76,.65) 70%,transparent)}
+.jd2-title-row{display:flex;justify-content:space-between;align-items:center;padding-bottom:10px;position:relative}
+.jd2-title-ar{font-size:.9rem;font-weight:800;color:#fff}
+.jd2-title-en{font-size:.67rem;color:rgba(201,168,76,.85);font-weight:600;letter-spacing:.5px}
+.jd2-tabs{display:flex;gap:3px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;position:relative}
+.jd2-tabs::-webkit-scrollbar{display:none}
+.jd2-tab{display:flex;align-items:center;gap:5px;padding:8px 14px 10px;border:none;background:rgba(255,255,255,.07);border-radius:8px 8px 0 0;font-family:'Tajawal',sans-serif;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.5);cursor:pointer;white-space:nowrap;transition:all .2s;border-bottom:2.5px solid transparent;flex-shrink:0}
+.jd2-tab.active{background:rgba(255,255,255,.14);color:#fff;border-bottom-color:#C9A84C}
+.jd2-tab:hover:not(.active){background:rgba(255,255,255,.1);color:rgba(255,255,255,.8)}
+.jd2-badge{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;border-radius:9px;padding:0 4px;background:rgba(255,255,255,.15);font-size:.58rem;font-weight:800;color:rgba(255,255,255,.6);transition:all .3s;font-family:Arial,sans-serif}
+.jd2-badge.partial{background:rgba(201,168,76,.35);color:#f0d080}
+.jd2-badge.full{background:#27ae60;color:#fff}
+.jd2-hint{font-size:.7rem;color:var(--muted);padding:8px 16px 6px;text-align:center}
+.jd2-views{padding:14px 16px 18px;min-height:300px}
+.jd2-view{display:none;flex-direction:column;align-items:center;gap:10px;animation:jdFade .22s ease}
+.jd2-view.active{display:flex}
+@keyframes jdFade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.jd2-view-title{font-size:.68rem;font-weight:800;color:var(--brand);letter-spacing:.1em;text-transform:uppercase;background:rgba(17,43,78,.07);border-radius:20px;padding:4px 16px;border:1px solid rgba(17,43,78,.1)}
+.jd2-svg-wrap{position:relative;display:inline-block}
+.jd2-svg-wrap.svf{width:min(220px,74vw)}
+.jd2-svg-wrap.svs{width:min(110px,36vw)}
+.jd2-svg-wrap svg{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 14px rgba(17,43,78,.18))}
+.jd2-sleeves-row{display:flex;gap:24px;justify-content:center;align-items:flex-start;width:100%}
+.jd2-sleeve-col{display:flex;flex-direction:column;align-items:center;gap:6px}
+.jd2-sleeve-col-lbl{font-size:.7rem;font-weight:800;color:var(--brand);background:rgba(17,43,78,.08);border-radius:20px;padding:3px 12px;letter-spacing:.04em;border:1px solid rgba(17,43,78,.12)}
+/* Hotspot buttons */
+.pos-hotspot{position:absolute;transform:translate(-50%,-50%);z-index:10;cursor:pointer;border:none;background:none;padding:0}
+.ph-btn{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#0A1E37,#1A3D6B);border:2.5px solid rgba(201,168,76,.5);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:all .25s;box-shadow:0 3px 10px rgba(17,43,78,.35),0 0 0 0 rgba(201,168,76,.25);animation:hotPulse 2.8s ease-in-out infinite}
+@keyframes hotPulse{0%,100%{box-shadow:0 3px 10px rgba(17,43,78,.3),0 0 0 0 rgba(201,168,76,.22)}50%{box-shadow:0 3px 10px rgba(17,43,78,.3),0 0 0 8px rgba(201,168,76,.0)}}
+.ph-btn:hover{transform:scale(1.18);box-shadow:0 6px 18px rgba(17,43,78,.5),0 0 0 4px rgba(201,168,76,.22);animation:none}
+.ph-btn .ph-num{font-size:.7rem;font-weight:800;color:#fff;font-family:Arial,sans-serif;pointer-events:none;line-height:1}
+.ph-btn .ph-img{width:100%;height:100%;object-fit:cover;display:none;pointer-events:none}
+.ph-btn .ph-text{font-size:.42rem;font-weight:700;color:#fff;text-align:center;padding:2px;display:none;line-height:1.2;word-break:break-all;max-width:38px;overflow:hidden;pointer-events:none}
+.ph-btn.has-data{border-color:#27ae60;background:linear-gradient(135deg,#1a5c2e,#27ae60);animation:none;box-shadow:0 3px 12px rgba(39,174,96,.45)}
+.ph-btn.has-data .ph-num{display:none}
+.ph-btn.has-img .ph-img{display:block}
+.ph-btn.has-img .ph-text{display:none!important}
+.ph-btn.has-text:not(.has-img) .ph-text{display:block}
+.ph-btn.has-note:not(.has-img):not(.has-text) .ph-num{display:block;color:#fff;font-size:.55rem}
+.ph-btn.has-note:not(.has-img):not(.has-text){background:linear-gradient(135deg,#1a5c2e,#27ae60);border-color:#27ae60;animation:none}
+/* Rect hotspot (back) */
+.ph-btn-rect{border-radius:8px;width:54px;height:30px}
+
+/* ───── POSITION MODAL ───── */
+.pos-modal{display:none;position:fixed;inset:0;z-index:1000;align-items:center;justify-content:center;padding:12px}
+.pos-modal.active{display:flex}
+.pos-modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(3px)}
+.pos-modal-box{position:relative;z-index:1;background:#fff;border-radius:18px;width:min(480px,96vw);max-height:92vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.pmb-header{background:linear-gradient(135deg,#060E1C 0%,#112B4E 65%,#1A3D6B 100%);padding:14px 18px;display:flex;align-items:center;justify-content:space-between;border-radius:18px 18px 0 0;position:sticky;top:0;z-index:2;box-shadow:0 2px 12px rgba(6,14,28,.4)}
+.pmb-pos-info{display:flex;align-items:center;gap:10px}
+.pmb-badge{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:800;font-family:Arial,sans-serif;flex-shrink:0}
+.pmb-ar{font-size:.9rem;font-weight:800;color:#fff}
+.pmb-en{font-size:.65rem;color:rgba(255,255,255,.6)}
+.pmb-close{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.15);border:none;color:#fff;font-size:.9rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s;flex-shrink:0}
+.pmb-close:hover{background:rgba(255,255,255,.3)}
+.pmb-body{padding:18px}
+.pmb-section{margin-bottom:16px}
+.pmb-section-hdr{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.pmb-section-hdr .s-ar{font-size:.82rem;font-weight:700;color:#112B4E}
+.pmb-section-hdr .s-en{font-size:.65rem;color:#3E5F82;font-weight:800}
+.pmb-img-drop{width:100%;height:150px;border:2px dashed var(--border);border-radius:12px;position:relative;overflow:hidden;background:var(--bg);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .2s}
+.pmb-img-drop:hover{border-color:#112B4E;background:#E5EAF4}
+.pmb-img-drop input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.pmb-drop-content{display:flex;flex-direction:column;align-items:center;gap:5px;pointer-events:none}
+.pmb-drop-icon{font-size:1.8rem}
+.pmb-drop-ar{font-size:.8rem;font-weight:700;color:var(--muted)}
+.pmb-drop-en{font-size:.62rem;color:#bbb}
+.pmb-img-full{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:none}
+.pmb-clear-img{width:100%;margin-top:7px;padding:7px;background:#fef0f0;border:1px solid #f5c0c0;border-radius:8px;color:#c0392b;font-family:'Tajawal',sans-serif;font-size:.78rem;font-weight:600;cursor:pointer;display:none}
+.pmb-or{display:flex;align-items:center;gap:10px;margin:14px 0}
+.pmb-or hr{flex:1;border:none;border-top:1px solid var(--border)}
+.pmb-or span{font-size:.75rem;color:var(--muted);font-weight:600;white-space:nowrap}
+.pmb-body input[type=text]{width:100%;padding:11px 13px;border:2px solid var(--border);border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.9rem;direction:rtl;outline:none;transition:border-color .2s;background:var(--bg)}
+.pmb-body input[type=text]:focus{border-color:#112B4E;box-shadow:0 0 0 3px rgba(17,43,78,.13);background:#fff}
+.pmb-body textarea{width:100%;padding:10px 12px;border:2px solid var(--border);border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.85rem;direction:rtl;outline:none;min-height:68px;resize:vertical;transition:border-color .2s;background:var(--bg)}
+.pmb-body textarea:focus{border-color:#112B4E;box-shadow:0 0 0 3px rgba(17,43,78,.13);background:#fff}
+.pmb-footer{padding:14px 18px;border-top:1px solid var(--border);display:flex;gap:10px;background:#f9f9fb;border-radius:0 0 18px 18px;position:sticky;bottom:0}
+.pmb-save{flex:2;padding:12px;background:linear-gradient(135deg,#112B4E,#1A3D6B);color:#fff;border:none;border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:800;cursor:pointer;transition:all .2s;box-shadow:0 4px 16px rgba(17,43,78,.4),inset 0 1px 0 rgba(255,255,255,.1)}
+.pmb-save:hover{background:linear-gradient(135deg,#0A1E37,#112B4E);transform:translateY(-1px);box-shadow:0 6px 20px rgba(17,43,78,.5)}
+.pmb-cancel{flex:1;padding:12px;background:var(--bg);border:2px solid var(--border);border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.85rem;font-weight:600;color:var(--text);cursor:pointer}
+
+/* Save */
+.btn-save-next{width:100%;padding:14px;background:linear-gradient(135deg,var(--green),#1a8a4a);color:#fff;border:none;border-radius:var(--radius);font-family:'Tajawal',sans-serif;font-size:1rem;font-weight:800;cursor:pointer;box-shadow:0 5px 18px rgba(39,174,96,.3);transition:all .2s;margin-top:10px}
+.btn-save-next:hover{transform:translateY(-2px)}
+
+/* ───── SCREEN 3: PRINT ───── */
+#screen-print{display:none}
+.print-page{max-width:760px;margin:0 auto;padding:0 14px 40px}
+.print-toolbar{background:#fff;padding:14px 20px;border-bottom:2px solid var(--border);display:flex;gap:10px;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.print-toolbar h3{font-size:.92rem;font-weight:800;color:var(--accent);flex:1}
+.btn-do-print{padding:10px 18px;background:var(--green);color:#fff;border:none;border-radius:8px;font-family:'Tajawal',sans-serif;font-size:.85rem;font-weight:700;cursor:pointer}
+.btn-back-forms{padding:10px 14px;background:var(--bg);border:2px solid var(--border);border-radius:8px;font-family:'Tajawal',sans-serif;font-size:.85rem;font-weight:700;color:var(--accent);cursor:pointer}
+.jacket-print-card{background:#fff;border-radius:14px;margin-top:18px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.09);page-break-after:always;break-after:page}
+.jpc-header{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:14px 22px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.jpc-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.45) 50%,transparent)}
+.jpc-header .jpc-num{font-size:1.2rem;font-weight:800;color:#fff}
+.jpc-header .jpc-num-en{font-size:.68rem;color:rgba(255,255,255,.5)}
+.jpc-header .jpc-store{font-size:.72rem;color:var(--gold-l);font-weight:700}
+.jpc-body{padding:18px 22px}
+.jpc-section-title{display:flex;justify-content:space-between;align-items:center;padding:7px 12px;background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);border-radius:7px;margin-bottom:10px;border-right:3px solid var(--gold);box-shadow:0 2px 10px rgba(6,14,28,.35)}
+.jpc-section-title .jst-ar{font-size:.78rem;font-weight:800;color:#fff}
+.jpc-section-title .jst-en{font-size:.62rem;color:rgba(201,168,76,.75)}
+.jpc-info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.jpc-field{background:var(--bg);border-radius:8px;padding:9px 11px}
+.jpc-field .jf-row{display:flex;justify-content:space-between;align-items:baseline}
+.jpc-field .jf-ar{font-size:.68rem;color:var(--accent);font-weight:700}
+.jpc-field .jf-en{font-size:.58rem;color:var(--muted);font-weight:400}
+.jpc-field .jf-val{font-size:.88rem;font-weight:800;color:var(--accent);margin-top:4px}
+.jpc-pos-groups{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.jpc-pg{border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.jpc-pg-hdr{display:flex;justify-content:space-between;align-items:center;padding:7px 12px;background:linear-gradient(135deg,#0A1E37,#1A3D6B);border-bottom:1px solid rgba(201,168,76,.2)}
+.jpc-pg-hdr .pgh-ar{font-size:.75rem;font-weight:800;color:#fff}
+.jpc-pg-hdr .pgh-en{font-size:.6rem;color:rgba(201,168,76,.7)}
+.jpc-pg-body{padding:8px;display:flex;flex-direction:column;gap:8px}
+.jpc-pos-item{display:grid;grid-template-columns:26px auto 1fr;gap:8px;align-items:start;padding:7px;background:var(--bg);border-radius:6px}
+.jpi-badge{width:26px;height:26px;border-radius:50%;background:#112B4E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:800;flex-shrink:0}
+.jpi-img img{width:70px;height:60px;object-fit:contain;border-radius:5px;border:1px solid #eee}
+.jpi-img .no-img{width:70px;height:60px;background:#f5f5f5;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:.58rem;color:#bbb;text-align:center}
+.jpi-note{font-size:.72rem;color:var(--text);line-height:1.4}
+.jpc-footer{background:var(--bg);padding:10px 20px;text-align:center;border-top:1px solid var(--border);font-size:.7rem;color:var(--muted)}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.75rem;font-weight:700}
+.b-boy{background:#e8f0fe;color:#1a56db}
+.b-girl{background:#fce8f3;color:#e74694}
+
+/* ── Shared data card (start screen) ── */
+.shared-card{background:#fff;border-radius:16px;box-shadow:0 6px 24px rgba(0,0,0,.1);margin-top:10px;overflow:hidden}
+.shared-card-hdr{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:13px 22px;display:flex;justify-content:space-between;align-items:center;position:relative}
+.shared-card-hdr::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.4) 50%,transparent)}
+.shared-card-hdr .sc-ar{font-size:.88rem;font-weight:800;color:#fff}
+.shared-card-hdr .sc-en{font-size:.65rem;color:rgba(255,255,255,.65);font-weight:700}
+.shared-card-body{padding:20px 22px 16px}
+.shared-card-body .fg{margin-bottom:14px}
+.terms-wrap{background:#f8f9fb;border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:12px;margin-top:8px}
+.terms-check-row{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+.terms-check-row input[type=checkbox]{width:18px;height:18px;margin-top:2px;accent-color:#112B4E;flex-shrink:0;cursor:pointer}
+.terms-check-text{font-size:.8rem;color:var(--text);line-height:1.5}
+.terms-link{color:#112B4E;font-weight:800;text-decoration:underline;cursor:pointer}
+/* Terms Modal */
+.terms-modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;align-items:center;justify-content:center;padding:16px}
+.terms-modal-overlay.open{display:flex}
+.terms-modal{background:#fff;border-radius:16px;max-width:560px;width:100%;max-height:80vh;overflow:hidden;display:flex;flex-direction:column}
+.terms-modal-hdr{background:linear-gradient(135deg,#0A1E37,#112B4E);padding:16px 20px;display:flex;justify-content:space-between;align-items:center}
+.terms-modal-hdr h3{color:#fff;font-size:1rem;font-weight:800;margin:0}
+.terms-modal-close{background:rgba(255,255,255,.2);border:none;color:#fff;width:30px;height:30px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.terms-modal-body{padding:20px;overflow-y:auto;flex:1}
+.terms-section{margin-bottom:16px}
+.terms-section h4{font-size:.85rem;font-weight:800;color:#112B4E;margin-bottom:6px}
+.terms-section p{font-size:.78rem;color:#444;line-height:1.7}
+.terms-modal-footer{padding:14px 20px;border-top:1px solid var(--border);display:flex;justify-content:flex-end}
+.btn-start-shared{width:100%;padding:15px;background:linear-gradient(135deg,#112B4E 0%,#1A3D6B 100%);color:#fff;border:none;border-radius:var(--radius);font-family:'Tajawal',sans-serif;font-size:1.05rem;font-weight:800;cursor:pointer;box-shadow:0 6px 24px rgba(17,43,78,.45),inset 0 1px 0 rgba(255,255,255,.12);transition:all .25s;margin-top:4px;position:relative;overflow:hidden}
+.btn-start-shared::after{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn-start-shared:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(17,43,78,.55)}
+.btn-start-shared:hover::after{left:160%}
+.btn-edit-shared{padding:7px 13px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);border-radius:8px;font-family:'Tajawal',sans-serif;font-size:.75rem;font-weight:700;color:#fff;cursor:pointer;transition:all .2s}
+.btn-edit-shared:hover{background:rgba(255,255,255,.25)}
+
+/* ── Summary print page (page 1) ── */
+.summary-print-page{background:#fff;border-radius:14px;margin-top:18px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.09);page-break-after:always;break-after:page}
+.spp-header{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:18px 24px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.spp-header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(201,168,76,.45) 50%,transparent)}
+.spp-title-ar{font-size:1rem;font-weight:800;color:#fff;margin-bottom:2px}
+.spp-title-en{font-size:.65rem;color:rgba(255,255,255,.55);font-weight:700;letter-spacing:.5px}
+.spp-store{font-size:.75rem;color:var(--gold-l);font-weight:700}
+.spp-body{padding:18px 22px}
+.spp-sec-title{background:linear-gradient(135deg,#060E1C 0%,#112B4E 60%,#1A3D6B 100%);padding:7px 12px;border-radius:7px;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;margin-top:18px;border-right:3px solid var(--gold);box-shadow:0 2px 10px rgba(6,14,28,.35)}
+.spp-sec-title:first-child{margin-top:0}
+.spp-sec-title .sst-ar{font-size:.78rem;font-weight:800;color:#fff}
+.spp-sec-title .sst-en{font-size:.62rem;color:rgba(201,168,76,.75);font-weight:700}
+.spp-shared-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px}
+.spp-field{background:var(--bg);border-radius:8px;padding:10px 12px;border:1px solid var(--border)}
+.spp-field .sf-lbl{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px}
+.spp-field .sf-ar{font-size:.68rem;font-weight:700;color:var(--accent)}
+.spp-field .sf-en{font-size:.55rem;color:var(--muted);font-weight:700}
+.spp-field .sf-val{font-size:.92rem;font-weight:800;color:var(--text)}
+.spp-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.spp-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.spp-table{width:100%;border-collapse:collapse;min-width:280px}
+.spp-table th{background:#E5EAF4;padding:7px 10px;font-size:.68rem;font-weight:800;color:var(--accent);border:1px solid var(--border);text-align:center}
+.spp-table td{padding:6px 10px;font-size:.78rem;font-weight:600;border:1px solid var(--border);text-align:center;color:var(--text)}
+.spp-table tr:nth-child(even) td{background:#f8f9fb}
+.spp-table td.tot{background:#E5EAF4;font-weight:800;color:#112B4E}
+.spp-table td.zero{color:#ccc}
+.spp-totals{display:flex;gap:10px;margin-top:0}
+.spp-tot{flex:1;text-align:center;padding:12px;border-radius:10px;border:2px solid var(--border);background:var(--bg)}
+.spp-tot .tn{font-size:1.7rem;font-weight:800;color:#112B4E;line-height:1}
+.spp-tot .tl{font-size:.7rem;font-weight:700;color:var(--muted);margin-top:4px}
+.spp-tot.spp-all{border-color:#112B4E;background:#E5EAF4}.spp-tot.spp-all .tn{color:#112B4E}
+.spp-tot.spp-boys{border-color:#1a56db;background:#e8f0fe}.spp-tot.spp-boys .tn{color:#1a56db}
+.spp-tot.spp-girls{border-color:#e74694;background:#fce8f3}.spp-tot.spp-girls .tn{color:#e74694}
+.spp-footer{background:var(--bg);padding:10px 22px;text-align:center;border-top:1px solid var(--border);font-size:.7rem;color:var(--muted)}
+
+/* ── Per-jacket preview card ── */
+.preview-card{background:var(--bg);border:2px solid var(--border);border-radius:12px;overflow:hidden;margin-top:20px}
+.preview-card-hdr{background:#eef3f9;padding:9px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--border)}
+.pch-ar{font-size:.82rem;font-weight:800;color:var(--accent)}
+.pch-en{font-size:.65rem;font-weight:700;color:var(--muted)}
+.preview-card-body{padding:12px 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pv-group{background:#fff;border-radius:8px;padding:10px 12px;border:1px solid var(--border)}
+.pv-group-hdr{font-size:.7rem;font-weight:800;color:#112B4E;padding-bottom:5px;margin-bottom:7px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between}
+.pv-row{display:flex;justify-content:space-between;gap:8px;margin-bottom:4px;align-items:baseline}
+.pv-k{font-size:.62rem;color:var(--muted);font-weight:700;flex-shrink:0}
+.pv-v{font-size:.72rem;font-weight:800;color:var(--text)}
+.pv-positions{display:flex;flex-wrap:nowrap;gap:3px;margin-top:7px;overflow-x:auto;padding-bottom:2px}
+.pvp{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:.44rem;font-weight:800;color:var(--muted);background:#f8f8f8;font-family:Arial,sans-serif;flex-shrink:0}
+.pvp.has{background:var(--green);border-color:var(--green);color:#fff}
+
+@media print{
+  .app-header,.nav-bar,.print-toolbar{display:none!important}
+  #screen-start,#screen-forms{display:none!important}
+  #screen-print{display:block!important}
+  .print-page{padding:0;max-width:100%}
+  .jacket-print-card,.summary-print-page{box-shadow:none;border:1px solid #ccc;border-radius:0;margin-top:0}
+  body{background:#fff}
+}
+/* ══════════════════════════════════
+   RESPONSIVE — TABLET  (≤ 900px)
+══════════════════════════════════ */
+@media(max-width:900px){
+  .forms-wrap,.start-wrap,.print-page{max-width:100%}
+  .spp-two{grid-template-columns:1fr}
+  .spp-shared-grid{grid-template-columns:1fr 1fr}
+  .jpc-info-grid{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ══════════════════════════════════
+   RESPONSIVE — MOBILE  (≤ 640px)
+══════════════════════════════════ */
+@media(max-width:640px){
+  /* Header */
+  .app-header{padding:18px 16px 14px}
+  .hdr-brand-text{font-size:2rem}
+  .hdr-form-title{font-size:.82rem}
+
+  /* Start screen */
+  .start-wrap{padding:0 10px 50px}
+  .start-card{padding:24px 18px}
+  .count-display{font-size:3rem}
+  .shared-card-body{padding:14px 14px 12px}
+  .quick-nums{gap:5px}
+  .qn{padding:5px 10px;font-size:.78rem}
+
+  /* Nav bar */
+  .nav-bar{padding:8px 10px}
+  .nav-top{flex-wrap:wrap;gap:6px}
+  .nav-title{font-size:.78rem;order:1;flex:1}
+  .nav-top-btns{order:2;flex-wrap:wrap;gap:4px}
+  .btn-sm{padding:5px 8px;font-size:.68rem}
+  /* Hide "البيانات الأساسية" label on very small — keep icon */
+  .btn-sm.btn-shared-text{display:none}
+
+  /* Form card */
+  .fc-body{padding:14px 12px}
+  .fc-header{padding:12px 16px}
+  .fc-header .fc-num{font-size:1.1rem}
+
+  /* Two column → one column */
+  .two-col{grid-template-columns:1fr;gap:10px}
+  .preview-card-body{grid-template-columns:1fr}
+
+  /* Size grid: smaller boxes */
+  .size-grid{gap:4px}
+  .sg label{width:44px;height:36px;font-size:.72rem}
+
+  /* Mat tabs */
+  .mat-tabs{gap:4px}
+  .mt label{font-size:.72rem;padding:7px 3px}
+
+  /* Collar row */
+  .collar-row{flex-wrap:wrap;gap:5px}
+  .collar-inputs{min-width:100%;flex:auto}
+  .collar-inputs input[type=text]{font-size:.75rem;padding:7px 9px}
+
+  /* Color swatches */
+  .color-swatches{gap:4px;padding:5px 6px}
+  .csw{width:20px;height:20px}
+
+  /* Radio cards */
+  .rc label{padding:8px 4px;font-size:.76rem}
+  .rc label .ico{font-size:1.1rem}
+
+  /* Section headings */
+  .bi-title .bi-ar{font-size:.82rem}
+  .bi-title .bi-en{font-size:.68rem}
+
+  /* Jacket diagram */
+  .jd2-svg-wrap.svf{width:min(200px,70vw)}
+  .jd2-svg-wrap.svs{width:min(100px,32vw)}
+  .jd2-sleeves-row{gap:16px}
+  .ph-btn{width:32px;height:32px}
+  .ph-btn .ph-num{font-size:.62rem}
+
+  /* Print summary */
+  .spp-shared-grid{grid-template-columns:1fr}
+  .spp-totals{flex-wrap:wrap}
+  .spp-tot{min-width:80px}
+  .spp-header{flex-direction:column;gap:6px;text-align:center}
+  .spp-body{padding:12px 14px}
+
+  /* Print jacket cards */
+  .jpc-info-grid{grid-template-columns:1fr 1fr!important}
+  .jpc-pos-groups{grid-template-columns:1fr}
+  .jpc-body{padding:12px 14px}
+
+  /* Button */
+  .btn-save-next{font-size:.9rem;padding:12px}
+  .btn-start-shared{font-size:.9rem;padding:13px}
+}
+
+/* ══════════════════════════════════
+   RESPONSIVE — SMALL PHONE  (≤ 400px)
+══════════════════════════════════ */
+@media(max-width:400px){
+  .hdr-brand-text{font-size:1.7rem}
+  .nav-top-btns{width:100%}
+  .btn-sm{flex:1;text-align:center;justify-content:center}
+  .size-grid{gap:3px}
+  .sg label{width:38px;height:34px;font-size:.65rem}
+  .rc{min-width:70px}
+  .jd2-svg-wrap.svf{width:min(180px,66vw)}
+  .jd2-svg-wrap.svs{width:min(88px,28vw)}
+  .jd2-sleeves-row{gap:12px}
+  .ph-btn{width:28px;height:28px}
+  .ph-btn .ph-num{font-size:.55rem}
+  .ph-btn-rect{width:44px;height:24px}
+}
+
+/* ══════ PART LABELS ══════ */
+.part-label{display:flex;align-items:center;gap:10px;margin:22px 0 14px;padding:9px 13px;background:linear-gradient(135deg,var(--brand-pale),#fff);border-radius:10px;border-right:4px solid var(--accent)}
+.part-label .pln{width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:.82rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.part-label .pli{line-height:1.3}
+.part-label .pli .pla{font-size:.82rem;font-weight:800;color:var(--accent)}
+.part-label .pli .ple{font-size:.62rem;color:var(--muted);font-weight:700}
+
+/* ══════ ORDER NUMBER DISPLAY ══════ */
+.order-num-display{background:#E5EAF4;border:2px solid #112B4E;border-radius:10px;padding:10px 13px;font-size:1rem;font-weight:800;color:#112B4E;letter-spacing:1.5px;direction:ltr;text-align:left;min-height:44px;display:flex;align-items:center}
+
+/* ══════ MINI JACKET OVERVIEW ══════ */
+.mini-jacket-overview{background:#f8f9fb;border-radius:12px;border:1px solid var(--border);padding:14px 12px;margin-top:6px}
+.mjo-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:6px}
+.mjo-htitle{display:flex;align-items:center;gap:6px}
+.mjo-title-ar{font-size:.82rem;font-weight:800;color:var(--accent)}
+.mjo-title-en{font-size:.62rem;color:var(--muted);font-weight:700}
+.mjo-legend{display:flex;gap:10px;font-size:.65rem;color:var(--muted)}
+.mjo-legend span{display:flex;align-items:center;gap:4px}
+.mjo-legend-dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex-shrink:0}
+.mjo-grid{display:flex;gap:6px;justify-content:space-between}
+.mjo-panel{flex:1;min-width:0;text-align:center;background:#fff;border:1px solid var(--border);border-radius:8px;padding:8px 4px}
+.mjo-panel-lbl{font-size:.56rem;font-weight:800;color:var(--muted);text-transform:uppercase;margin-bottom:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mjo-positions{display:flex;flex-direction:column;align-items:center;gap:5px}
+.mjo-pos-row{display:flex;gap:5px;justify-content:center}
+.mjo-badge{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.58rem;font-weight:800;border:2px solid;transition:all .3s}
+.mjo-badge.filled{background:var(--green);border-color:#1a7a3c;color:#fff;box-shadow:0 2px 6px rgba(39,174,96,.35)}
+.mjo-badge.empty{background:#f0f0f0;border-color:#ddd;color:#aaa}
+@media(max-width:640px){.mjo-panel-lbl{font-size:.5rem}.mjo-badge{width:22px;height:22px;font-size:.5rem}}
+
+/* ══════ EXPORT MODAL ══════ */
+.export-modal{display:none;position:fixed;inset:0;z-index:600;align-items:center;justify-content:center}
+.export-modal.active{display:flex}
+.export-modal-bg{position:absolute;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(3px)}
+.export-modal-box{position:relative;z-index:1;background:#fff;border-radius:20px;width:min(400px,95vw);padding:28px 24px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.emb-close{position:absolute;top:12px;left:12px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--muted);width:30px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:background .2s}
+.emb-close:hover{background:var(--bg)}
+.emb-title{font-size:1.05rem;font-weight:800;color:var(--accent);margin-bottom:3px;text-align:center}
+.emb-sub{font-size:.72rem;color:var(--muted);text-align:center;margin-bottom:18px}
+.export-options{display:flex;flex-direction:column;gap:10px}
+.export-opt{display:flex;align-items:center;gap:14px;padding:12px 16px;border:2px solid var(--border);border-radius:12px;cursor:pointer;transition:all .2s;background:var(--bg);text-align:right;width:100%}
+.export-opt:hover{border-color:var(--accent);background:var(--brand-pale);transform:translateX(-2px)}
+.eo-ico{font-size:1.8rem;flex-shrink:0;line-height:1}
+.eo-info .eo-title{font-size:.88rem;font-weight:800;color:var(--text)}
+.eo-info .eo-sub{font-size:.65rem;color:var(--muted);margin-top:2px}
+.btn-export{background:linear-gradient(135deg,#112B4E 0%,#1A3D6B 100%);color:#fff;box-shadow:0 4px 16px rgba(17,43,78,.45),inset 0 1px 0 rgba(255,255,255,.1);position:relative;overflow:hidden}
+.btn-export::after{content:'';position:absolute;top:-50%;left:-60%;width:40%;height:200%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.1),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn-export:hover{box-shadow:0 6px 24px rgba(17,43,78,.55),inset 0 1px 0 rgba(255,255,255,.15);transform:translateY(-1px)}
+.btn-export:hover::after{left:160%}
+
+/* ══════ NOTES FIELD ══════ */
+#f-notes{min-height:56px}
+
+/* ══════ LOADING OVERLAY ══════ */
+.loading-overlay{display:none;position:fixed;inset:0;z-index:700;background:rgba(27,68,112,.85);align-items:center;justify-content:center;flex-direction:column;gap:14px}
+.loading-overlay.active{display:flex}
+.loading-spinner{width:48px;height:48px;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading-text{color:#fff;font-size:.95rem;font-weight:700}
+</style>
+</head>
+<body>
+
+<!-- ══════ SCREEN 1: START ══════ -->
+<div id="screen-start">
+  <div class="app-header">
+    <div class="hdr-logo-wrap">
+      <div class="hdr-brand-logo">
+        <div class="hdr-brand-text">
+          ghar<span class="brand-z-wrap">Z
+            <svg class="hdr-needle" width="28" height="32" viewBox="0 0 28 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="24" y1="2" x2="4" y2="28" stroke="white" stroke-width="1.2" stroke-linecap="round"/>
+              <ellipse cx="24.5" cy="3" rx="3" ry="1.5" transform="rotate(-55 24.5 3)" stroke="white" stroke-width="1.2" fill="none"/>
+              <circle cx="23" cy="4" r="1.5" fill="none" stroke="white" stroke-width="1"/>
+              <path d="M4 28 Q1 31 3 30 Q5 29 4 28Z" fill="white" opacity=".7"/>
+            </svg>
+          </span>ah
+        </div>
+      </div>
+      <div class="hdr-ar-sub">متجر غرزة</div>
+    </div>
+    <div class="hdr-divider"></div>
+    <div class="hdr-form-title">نظام طلبات جاكيتات التخرج</div>
+    <div class="hdr-form-en">Graduation Jacket Order System</div>
+  </div>
+  <div class="start-wrap">
+    <div class="start-card">
+      <div class="start-title-row">
+        <span class="start-sub" dir="ltr">How many jackets to order?</span>
+        <span class="start-label">كم عدد الجاكيتات؟</span>
+      </div>
+      <div class="count-display" id="count-disp">5 <span>Jackets</span></div>
+      <div class="slider-wrap">
+        <input type="range" id="count-slider" min="5" max="100" value="5" oninput="updateCount(this.value)">
+      </div>
+      <div class="quick-nums">
+        <button class="qn active" onclick="setCount(5)">5</button>
+        <button class="qn" onclick="setCount(10)">10</button>
+        <button class="qn" onclick="setCount(15)">15</button>
+        <button class="qn" onclick="setCount(20)">20</button>
+        <button class="qn" onclick="setCount(30)">30</button>
+        <button class="qn" onclick="setCount(50)">50</button>
+        <button class="qn" onclick="setCount(100)">100</button>
+      </div>
+      <button class="btn-start" onclick="scrollToShared()" style="display:flex;justify-content:space-between;align-items:center">
+        <span dir="ltr" style="font-size:.82em;font-weight:600;opacity:.9">Next: Shared Data →</span>
+        <span>التالي ←</span>
+      </button>
+    </div>
+
+    <!-- ── Shared data card ── -->
+    <div class="shared-card" id="shared-card">
+      <div class="shared-card-hdr">
+        <div>
+          <div class="sc-ar">البيانات الأساسية لجميع الجاكيتات</div>
+          <div class="sc-en" style="margin-top:2px">Shared Data — applies to all jackets</div>
+        </div>
+      </div>
+      <div class="shared-card-body">
+
+        <!-- Order Info -->
+        <div class="sec-div" style="margin:0 0 12px">
+          <div class="dot"></div>
+          <div class="bi-title"><span class="bi-ar">معلومات الطلب</span><span class="bi-en">Order Info</span></div>
+        </div>
+        <div class="two-col" style="margin-bottom:14px">
+          <div class="fg">
+            <div class="lbl"><span class="lbl-ar">رقم جوال العميل <span class="req">*</span></span><span class="lbl-en">Client Phone</span></div>
+            <input type="text" id="sh-phone" placeholder="05xxxxxxxx" maxlength="15" oninput="generateOrderNum()" dir="ltr">
+          </div>
+          <div class="fg">
+            <div class="lbl"><span class="lbl-ar">تاريخ الطلب</span><span class="lbl-en">Order Date</span></div>
+            <input type="text" id="sh-date" dir="ltr">
+          </div>
+        </div>
+        <div class="fg" style="margin-bottom:20px">
+          <div class="lbl"><span class="lbl-ar">رقم الطلب</span><span class="lbl-en">Order Number</span></div>
+          <div class="order-num-display" id="sh-order-num">GH????-????</div>
+          <div class="hint">يتولد تلقائياً من رقم الجوال • Auto-generated from phone number</div>
+        </div>
+
+        <!-- Body -->
+        <div class="sec-div" style="margin:0 0 12px">
+          <div class="dot"></div>
+          <div class="bi-title"><span class="bi-ar">الجسم</span><span class="bi-en">Body</span></div>
+        </div>
+        <div class="fg">
+          <div class="lbl"><span class="lbl-ar">نوع الجسم <span class="req">*</span></span><span class="lbl-en">Body Type</span></div>
+          <div class="mat-tabs">
+            <div class="mt"><input type="radio" name="sh-body-mat" id="sh-bm-c" value="Cotton" onchange="updateMatColors('body',this.value)"><label for="sh-bm-c">🧵<br>قطن<span class="mat-en">Cotton</span></label></div>
+            <div class="mt"><input type="radio" name="sh-body-mat" id="sh-bm-l" value="Leather" onchange="updateMatColors('body',this.value)"><label for="sh-bm-l">🪡<br>جلد<span class="mat-en">Leather</span></label></div>
+            <div class="mt"><input type="radio" name="sh-body-mat" id="sh-bm-b" value="Beyond" onchange="updateMatColors('body',this.value)"><label for="sh-bm-b">✨<br>بيوندد<span class="mat-en">Beyond</span></label></div>
+          </div>
+        </div>
+        <div class="fg" id="body-color-wrap" style="display:none">
+          <div class="lbl"><span class="lbl-ar">لون الجسم <span class="req">*</span></span><span class="lbl-en">Body Color</span></div>
+          <input type="text" id="sh-body-color" placeholder="e.g. Black, Navy, Dark Gray...">
+          <div class="csw-lbl" id="body-color-lbl"></div>
+          <div class="color-swatches" id="sh-body-sw">
+            <div id="body-sw-leather" style="display:none">
+              <div class="csw" style="background:#1a1a1a" title="Black" onclick="pickColor('sh-body-color','Black',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#f5f5f5;border-color:#ccc" title="White" onclick="pickColor('sh-body-color','White',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#4d4d4d" title="Dark Gray" onclick="pickColor('sh-body-color','Dark Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#888888" title="Gray" onclick="pickColor('sh-body-color','Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#c0c0c0;border-color:#aaa" title="Light Gray" onclick="pickColor('sh-body-color','Light Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#0d1930" title="Dark Navy" onclick="pickColor('sh-body-color','Dark Navy',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#1c3566" title="Navy" onclick="pickColor('sh-body-color','Navy',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#6b0f1a" title="Maroon" onclick="pickColor('sh-body-color','Maroon',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#5c2e0e" title="Dark Brown" onclick="pickColor('sh-body-color','Dark Brown',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#e8a0b0;border-color:#ddd" title="Pink" onclick="pickColor('sh-body-color','Pink',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#2d4a2d" title="Dark Green" onclick="pickColor('sh-body-color','Dark Green',this,'sh-body-sw')"></div>
+            </div>
+            <div id="body-sw-cotton" style="display:none">
+
+              <div class="csw" style="background:#1a1a1a" title="Black" onclick="pickColor('sh-body-color','Black',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#f5f5f5;border-color:#ccc" title="White" onclick="pickColor('sh-body-color','White',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#4d4d4d" title="Dark Gray" onclick="pickColor('sh-body-color','Dark Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#888888" title="Gray" onclick="pickColor('sh-body-color','Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#c0c0c0;border-color:#aaa" title="Light Gray" onclick="pickColor('sh-body-color','Light Gray',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#0d1930" title="Dark Navy" onclick="pickColor('sh-body-color','Dark Navy',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#1c3566" title="Navy" onclick="pickColor('sh-body-color','Navy',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#cc2222" title="Red" onclick="pickColor('sh-body-color','Red',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#6b0f1a" title="Maroon" onclick="pickColor('sh-body-color','Maroon',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#5c2e0e" title="Dark Brown" onclick="pickColor('sh-body-color','Dark Brown',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#e8a0b0;border-color:#ddd" title="Pink" onclick="pickColor('sh-body-color','Pink',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#2d4a2d" title="Dark Green" onclick="pickColor('sh-body-color','Dark Green',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#78c478" title="Pistachio Green" onclick="pickColor('sh-body-color','Pistachio Green',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#2255bb" title="Royal Blue" onclick="pickColor('sh-body-color','Royal Blue',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#5aade0" title="Sky Blue" onclick="pickColor('sh-body-color','Sky Blue',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#e87020" title="Orange" onclick="pickColor('sh-body-color','Orange',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#f5c518;border-color:#ddd" title="Yellow" onclick="pickColor('sh-body-color','Yellow',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#6b3fa0" title="Purple" onclick="pickColor('sh-body-color','Purple',this,'sh-body-sw')"></div>
+              <div class="csw" style="background:#a870c8" title="Light Purple" onclick="pickColor('sh-body-color','Light Purple',this,'sh-body-sw')"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sleeves -->
+        <div class="sec-div" style="margin:14px 0 12px">
+          <div class="dot"></div>
+          <div class="bi-title"><span class="bi-ar">الأكمام</span><span class="bi-en">Sleeves</span></div>
+        </div>
+        <div class="fg">
+          <div class="lbl"><span class="lbl-ar">نوع الأكمام <span class="req">*</span></span><span class="lbl-en">Sleeves Type</span></div>
+          <div class="mat-tabs">
+            <div class="mt"><input type="radio" name="sh-slv-mat" id="sh-sm-c" value="Cotton" onchange="updateMatColors('slv',this.value)"><label for="sh-sm-c">🧵<br>قطن<span class="mat-en">Cotton</span></label></div>
+            <div class="mt"><input type="radio" name="sh-slv-mat" id="sh-sm-l" value="Leather" onchange="updateMatColors('slv',this.value)"><label for="sh-sm-l">🪡<br>جلد<span class="mat-en">Leather</span></label></div>
+            <div class="mt"><input type="radio" name="sh-slv-mat" id="sh-sm-b" value="Beyond" onchange="updateMatColors('slv',this.value)"><label for="sh-sm-b">✨<br>بيوندد<span class="mat-en">Beyond</span></label></div>
+          </div>
+        </div>
+        <div class="fg" id="slv-color-wrap" style="display:none">
+          <div class="lbl"><span class="lbl-ar">لون الأكمام <span class="req">*</span></span><span class="lbl-en">Sleeves Color</span></div>
+          <input type="text" id="sh-slv-color" placeholder="e.g. White, Navy, Royal Blue...">
+          <div class="csw-lbl" id="slv-color-lbl"></div>
+          <div class="color-swatches" id="sh-slv-sw">
+            <div id="slv-sw-leather" style="display:none">
+              <div class="csw" style="background:#1a1a1a" title="Black" onclick="pickColor('sh-slv-color','Black',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#f5f5f5;border-color:#ccc" title="White" onclick="pickColor('sh-slv-color','White',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#4d4d4d" title="Dark Gray" onclick="pickColor('sh-slv-color','Dark Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#888888" title="Gray" onclick="pickColor('sh-slv-color','Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#c0c0c0;border-color:#aaa" title="Light Gray" onclick="pickColor('sh-slv-color','Light Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#0d1930" title="Dark Navy" onclick="pickColor('sh-slv-color','Dark Navy',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#1c3566" title="Navy" onclick="pickColor('sh-slv-color','Navy',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#6b0f1a" title="Maroon" onclick="pickColor('sh-slv-color','Maroon',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#5c2e0e" title="Dark Brown" onclick="pickColor('sh-slv-color','Dark Brown',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#e8a0b0;border-color:#ddd" title="Pink" onclick="pickColor('sh-slv-color','Pink',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#2d4a2d" title="Dark Green" onclick="pickColor('sh-slv-color','Dark Green',this,'sh-slv-sw')"></div>
+            </div>
+            <div id="slv-sw-cotton" style="display:none">
+
+              <div class="csw" style="background:#1a1a1a" title="Black" onclick="pickColor('sh-slv-color','Black',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#f5f5f5;border-color:#ccc" title="White" onclick="pickColor('sh-slv-color','White',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#4d4d4d" title="Dark Gray" onclick="pickColor('sh-slv-color','Dark Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#888888" title="Gray" onclick="pickColor('sh-slv-color','Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#c0c0c0;border-color:#aaa" title="Light Gray" onclick="pickColor('sh-slv-color','Light Gray',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#0d1930" title="Dark Navy" onclick="pickColor('sh-slv-color','Dark Navy',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#1c3566" title="Navy" onclick="pickColor('sh-slv-color','Navy',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#cc2222" title="Red" onclick="pickColor('sh-slv-color','Red',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#6b0f1a" title="Maroon" onclick="pickColor('sh-slv-color','Maroon',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#5c2e0e" title="Dark Brown" onclick="pickColor('sh-slv-color','Dark Brown',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#e8a0b0;border-color:#ddd" title="Pink" onclick="pickColor('sh-slv-color','Pink',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#2d4a2d" title="Dark Green" onclick="pickColor('sh-slv-color','Dark Green',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#78c478" title="Pistachio Green" onclick="pickColor('sh-slv-color','Pistachio Green',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#2255bb" title="Royal Blue" onclick="pickColor('sh-slv-color','Royal Blue',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#5aade0" title="Sky Blue" onclick="pickColor('sh-slv-color','Sky Blue',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#e87020" title="Orange" onclick="pickColor('sh-slv-color','Orange',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#f5c518;border-color:#ddd" title="Yellow" onclick="pickColor('sh-slv-color','Yellow',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#6b3fa0" title="Purple" onclick="pickColor('sh-slv-color','Purple',this,'sh-slv-sw')"></div>
+              <div class="csw" style="background:#a870c8" title="Light Purple" onclick="pickColor('sh-slv-color','Light Purple',this,'sh-slv-sw')"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collar -->
+        <div class="sec-div" style="margin:4px 0 12px">
+          <div class="dot"></div>
+          <div class="bi-title"><span class="bi-ar">الرقبة / نهاية الأكمام</span><span class="bi-en">Collar &amp; Cuffs</span></div>
+        </div>
+        <div class="fg">
+          <div class="lbl"><span class="lbl-ar">عدد الألوان <span class="req">*</span></span><span class="lbl-en">Rib</span></div>
+          <div class="collar-row">
+            <div class="crc"><input type="radio" name="sh-collar-t" id="sh-ct-1" value="One Color" onchange="toggleSharedCollar()"><label for="sh-ct-1"><span class="c-ico">🎨</span>لون واحد<span class="c-sub">One Color</span></label></div>
+            <div class="crc"><input type="radio" name="sh-collar-t" id="sh-ct-2" value="Two Colors" onchange="toggleSharedCollar()"><label for="sh-ct-2"><span class="c-ico">🎭</span>لونين<span class="c-sub">Two Colors</span></label></div>
+            <div class="collar-inputs" id="sh-collar-extra">
+              <input type="text" id="sh-collar-main" placeholder="Main color... e.g. White">
+              <input type="text" id="sh-collar-stripe" placeholder="Stripe color... e.g. Navy" style="display:none">
+            </div>
+          </div>
+        </div>
+
+        <div class="terms-wrap">
+          <label class="terms-check-row">
+            <input type="checkbox" id="terms-checkbox">
+            <span class="terms-check-text">
+              أوافق على <a class="terms-link" onclick="openTermsModal();return false;" href="#">الشروط والأحكام</a> الخاصة بطلبات جاكيتات التخرج —
+              I agree to the <a class="terms-link" onclick="openTermsModal();return false;" href="#">Terms &amp; Conditions</a>
+            </span>
+          </label>
+        </div>
+        <button class="btn-start-shared" onclick="startForms()">🎓 &nbsp; ابدأ تعبئة البيانات الخاصة &nbsp;/&nbsp; Start Individual Forms</button>
+
+<!-- ══ Terms & Conditions Modal ══ -->
+<div class="terms-modal-overlay" id="terms-modal-overlay" onclick="if(event.target===this)closeTermsModal()">
+  <div class="terms-modal">
+    <div class="terms-modal-hdr">
+      <h3>الشروط والأحكام — Terms &amp; Conditions</h3>
+      <button class="terms-modal-close" onclick="closeTermsModal()">✕</button>
+    </div>
+    <div class="terms-modal-body">
+
+      <div class="terms-section">
+        <h4>١. تأكيد الطلب — Order Confirmation</h4>
+        <p>يُعدّ الطلب مؤكداً بعد مراجعة البيانات والموافقة عليها من قِبل العميل وسداد الدفعة المقدمة. لا يُبدأ بالإنتاج قبل استيفاء هذين الشرطين.<br>
+        The order is confirmed after the client reviews and approves all details and pays the deposit. Production does not begin before both conditions are met.</p>
+        <p style="margin-top:8px;font-weight:700;color:#c0392b">
+        يجب كتابة جميع الملاحظات والتعليمات باللغة الإنجليزية داخل نموذج الطلب. لا يتحمل متجر غرزة أي مسؤولية عن أي تفاصيل أو ملاحظات لم يتم إدراجها في النموذج.<br>
+        All notes and instructions must be written in English within the order form. gharZah Store is not responsible for any details or notes not included in the form.
+        </p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٢. الدفع — Payment</h4>
+        <p>يُشترط سداد ٥٠٪ من قيمة الطلب مقدماً، والباقي عند الاستلام. الأسعار تشمل التطريز والتوصيل داخل المنطقة المتفق عليها.<br>
+        A 50% deposit is required upfront; the remaining balance is due upon delivery. Prices include embroidery and delivery within the agreed area.</p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٣. المقاسات — Sizing</h4>
+        <p>العميل مسؤول مسؤولية كاملة عن دقة المقاسات المُدخلة. متجر غرزة غير مسؤول عن أي أخطاء في المقاس بعد تأكيد الطلب وبدء الإنتاج.<br>
+        The client is fully responsible for the accuracy of entered sizes. gharZah Store is not liable for sizing errors after order confirmation and production begins.</p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٤. التصميم والتطريز — Design & Embroidery</h4>
+        <p>لا يمكن تعديل مواضع التطريز أو النصوص أو الصور بعد الموافقة النهائية على التصميم. يُرجى المراجعة الدقيقة قبل التأكيد.<br>
+        Embroidery positions, texts, and images cannot be modified after final design approval. Please review carefully before confirming.</p>
+        <p style="margin-top:8px">
+        قد تختلف ألوان خيوط التطريز عما هو ظاهر في الصور أو التصاميم، نظراً لاختلاف طبيعة التطريز عن التصوير من حيث الألوان والوضوح والتفاصيل الدقيقة. هذا أمر طبيعي وخارج عن إرادتنا.<br>
+        Embroidery thread colors may differ from images or designs, as embroidery quality naturally differs from photography in terms of color accuracy and clarity. This is inherent to the craft and beyond our control.
+        </p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٥. الألوان — Colors</h4>
+        <p>قد تختلف الألوان الفعلية قليلاً عن ما يظهر على الشاشة نظراً لاختلاف إعدادات العرض. غرزة غير مسؤولة عن فروقات طفيفة في درجات الألوان.<br>
+        Actual colors may slightly differ from on-screen appearance due to display settings. gharZah is not responsible for minor color variations.</p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٦. مدة التنفيذ — Delivery Timeline</h4>
+        <p>المدة المعتادة للتنفيذ من <strong>٤ إلى ٨ أسابيع</strong> من تاريخ تأكيد الطلب وسداد المقدم. في حال وجود شعارات أو تصاميم من خارج كتالوج غرزة، سيتم إضافة <strong>٣ أسابيع إضافية</strong> إلى المدة المحددة.<br>
+        Standard production time is <strong>4–8 weeks</strong> from order confirmation and deposit payment. If logos or designs outside the gharZah catalog are requested, an additional <strong>3 weeks</strong> will be added to the timeline.</p>
+      </div>
+
+      <div class="terms-section">
+        <h4>٧. الإلغاء والاسترداد — Cancellation & Refunds</h4>
+        <p>لا يحق للعميل إلغاء الطلب أو المطالبة باسترداد المبلغ بعد بدء الإنتاج. في حالة وجود عيب في التصنيع، يتحمل المتجر مسؤولية الإصلاح أو الاستبدال.<br>
+        Orders cannot be cancelled or refunded after production begins. In case of a manufacturing defect, the store is responsible for repair or replacement.</p>
+      </div>
+
+    </div>
+    <div class="terms-modal-footer">
+      <button class="btn-start-shared" style="width:auto;padding:10px 28px;margin:0;font-size:.9rem" onclick="acceptTerms()">
+        أوافق — I Agree ✓
+      </button>
+    </div>
+  </div>
+</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ SCREEN 2: FORMS ══════ -->
+<div id="screen-forms">
+  <div class="nav-bar">
+    <div class="nav-inner">
+      <div class="nav-top">
+        <div class="nav-title" id="nav-title">الجاكيت 1 من 1</div>
+        <div class="nav-top-btns">
+          <button class="btn-sm btn-prev" onclick="navigate(-1)">&#8594; السابق</button>
+          <button class="btn-sm btn-next" onclick="navigate(1)">التالي &#8592;</button>
+          <button class="btn-sm" style="background:#E5EAF4;border:2px solid #112B4E;color:#112B4E" onclick="backToStart()">✏️ البيانات الأساسية</button>
+          <button class="btn-sm btn-export" onclick="showExportModal()">📤 تصدير</button>
+        </div>
+      </div>
+      <div class="nav-numbers" id="nav-numbers"></div>
+      <div class="prog-wrap">
+        <div class="prog-bar"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+        <div class="prog-text"><span id="prog-text-ar">0 مكتمل</span><span id="prog-text-pct">0%</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="forms-wrap">
+    <div class="form-card" id="form-card">
+      <div class="fc-header">
+        <div>
+          <div class="fc-num" id="fc-num">الجاكيت #1</div>
+          <div class="fc-num-en" id="fc-num-en">Jacket #1</div>
+        </div>
+        <div class="fc-status" id="fc-status">⬜ غير مكتمل</div>
+      </div>
+      <div class="fc-body">
+
+        <!-- ── PART 1 ── -->
+        <div class="part-label">
+          <div class="pln">١</div>
+          <div class="pli"><div class="pla">البيانات الخاصة <span class="req">*</span></div><div class="ple">Individual Data</div></div>
+        </div>
+        <div class="fg">
+          <div class="lbl"><span class="lbl-ar">الاسم الكامل <span class="req">*</span></span><span class="lbl-en">Name</span></div>
+          <input type="text" id="f-name" placeholder="الاسم الكامل">
+        </div>
+        <div class="two-col">
+          <div class="fg">
+            <div class="lbl"><span class="lbl-ar">نوع المقاس <span class="req">*</span></span><span class="lbl-en">M & F</span></div>
+            <div class="radio-cards">
+              <div class="rc"><input type="radio" name="gender" id="g-boy" value="أولاد"><label for="g-boy"><span class="ico">👦</span>أولاد<span class="sub">Boys</span></label></div>
+              <div class="rc"><input type="radio" name="gender" id="g-girl" value="بنات"><label for="g-girl"><span class="ico">👧</span>بنات<span class="sub">Girls</span></label></div>
+            </div>
+          </div>
+          <div class="fg">
+            <div class="lbl"><span class="lbl-ar">المقاس <span class="req">*</span></span><span class="lbl-en">Size</span></div>
+            <div class="size-grid">
+              <div class="sg"><input type="radio" name="size" id="sz-xs" value="XS"><label for="sz-xs">XS</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-s" value="S"><label for="sz-s">S</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-m" value="M"><label for="sz-m">M</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-l" value="L"><label for="sz-l">L</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-xl" value="XL"><label for="sz-xl">XL</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-2xl" value="2XL"><label for="sz-2xl">2XL</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-3xl" value="3XL"><label for="sz-3xl">3XL</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-4xl" value="4XL"><label for="sz-4xl">4XL</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-5xl" value="5XL"><label for="sz-5xl">5XL</label></div>
+              <div class="sg"><input type="radio" name="size" id="sz-6xl" value="6XL"><label for="sz-6xl">6XL</label></div>
+            </div>
+          </div>
+        </div>
+        <div class="fg" style="margin-top:14px">
+          <div class="lbl"><span class="lbl-ar">ملاحظات عامة</span><span class="lbl-en">General Notes</span></div>
+          <textarea id="f-notes" placeholder="أي ملاحظات خاصة بهذا الجاكيت (اختياري)..."></textarea>
+        </div>
+
+        <hr class="sdiv" style="margin:6px 0 0">
+
+        <!-- ── PART 2 ── -->
+        <div class="part-label" style="margin-top:18px">
+          <div class="pln">٢</div>
+          <div class="pli"><div class="pla">خريطة مواضع الجاكيت</div><div class="ple">Jacket Position Map — Tap to add image or text</div></div>
+        </div>
+        <div class="jd2">
+          <!-- Header + Tabs -->
+          <div class="jd2-hdr">
+            <div class="jd2-title-row">
+              <span class="jd2-title-ar">📍 مواضع التطريز</span>
+              <span class="jd2-title-en">Embroidery Locations</span>
+            </div>
+            <div class="jd2-tabs">
+              <button class="jd2-tab active" data-view="front" onclick="jdTab(this)">
+                <span>الأمام</span><span class="jd2-badge" id="jdb-front">2</span>
+              </button>
+              <button class="jd2-tab" data-view="sleeves" onclick="jdTab(this)">
+                <span>الأكمام</span><span class="jd2-badge" id="jdb-sleeves">8</span>
+              </button>
+              <button class="jd2-tab" data-view="back" onclick="jdTab(this)">
+                <span>الخلف</span><span class="jd2-badge" id="jdb-back">3</span>
+              </button>
+              <button class="jd2-tab" data-view="inside" onclick="jdTab(this)">
+                <span>الداخل</span><span class="jd2-badge" id="jdb-inside">1</span>
+              </button>
+            </div>
+          </div>
+          <div class="jd2-hint">اضغط على أي رقم لإضافة صورة أو نص • Tap any number to add image or text</div>
+
+          <!-- Views -->
+          <div class="jd2-views">
+
+            <!-- ── FRONT VIEW ── -->
+            <div class="jd2-view active" id="jdv-front">
+              <div class="jd2-view-title">FRONT VIEW — الأمام</div>
+              <div class="jd2-svg-wrap svf">
+                <svg viewBox="0 0 200 245" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M52,52 L10,68 L6,192 L44,198 L52,118" fill="#ddd5b8"/>
+                  <path d="M148,52 L190,68 L194,192 L156,198 L148,118" fill="#ddd5b8"/>
+                  <path d="M52,50 L148,50 L152,212 L48,212 Z" fill="#1c3566"/>
+                  <path d="M82,50 Q100,34 118,50 L112,62 Q100,48 88,62 Z" fill="#ddd5b8"/>
+                  <path d="M78,50 Q100,30 122,50" fill="none" stroke="#ddd5b8" stroke-width="7" stroke-linecap="round"/>
+                  <path d="M81,47 Q100,31 119,47" fill="none" stroke="#1c3566" stroke-width="1" opacity=".4"/>
+                  <path d="M83,52 Q100,37 117,52" fill="none" stroke="#1c3566" stroke-width="1" opacity=".4"/>
+                  <rect x="98.5" y="65" width="3" height="148" fill="#ddd5b8" opacity=".2" rx="1"/>
+                  <circle cx="100" cy="100" r="3" fill="#ddd5b8"/>
+                  <circle cx="100" cy="120" r="3" fill="#ddd5b8"/>
+                  <circle cx="100" cy="140" r="3" fill="#ddd5b8"/>
+                  <circle cx="100" cy="160" r="3" fill="#ddd5b8"/>
+                  <circle cx="100" cy="180" r="3" fill="#ddd5b8"/>
+                  <rect x="6" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="156" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="48" y="202" width="104" height="14" rx="5" fill="#ddd5b8"/>
+                  <!-- Zone guides -->
+                  <circle cx="72" cy="88" r="22" fill="rgba(201,168,76,.08)" stroke="rgba(201,168,76,.3)" stroke-width="1" stroke-dasharray="4,3"/>
+                  <circle cx="128" cy="88" r="22" fill="rgba(201,168,76,.08)" stroke="rgba(201,168,76,.3)" stroke-width="1" stroke-dasharray="4,3"/>
+                </svg>
+                <!-- Hotspot 01: viewer's left = wearer's RIGHT chest -->
+                <button class="pos-hotspot" style="left:36%;top:36%" onclick="openPosModal('01','صدر يمين','Right Chest')">
+                  <div class="ph-btn" id="hs-01"><span class="ph-num">01</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+                <!-- Hotspot 02: viewer's right = wearer's LEFT chest -->
+                <button class="pos-hotspot" style="left:64%;top:36%" onclick="openPosModal('02','صدر يسار','Left Chest')">
+                  <div class="ph-btn" id="hs-02"><span class="ph-num">02</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+              </div>
+            </div>
+
+            <!-- ── SLEEVES VIEW (both side by side) ── -->
+            <div class="jd2-view" id="jdv-sleeves">
+              <div class="jd2-sleeves-row">
+                <!-- RIGHT SLEEVE -->
+                <div class="jd2-sleeve-col">
+                  <div class="jd2-sleeve-col-lbl">الكم الأيمن · RS</div>
+                  <div class="jd2-svg-wrap svs">
+                    <svg viewBox="0 0 110 245" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M22,18 Q55,8 88,18 L84,198 Q55,208 26,198 Z" fill="#ddd5b8"/>
+                      <path d="M22,18 Q8,28 12,55 L24,52 Q20,35 32,25 Z" fill="#c8bfa2"/>
+                      <rect x="24" y="194" width="62" height="16" rx="7" fill="#ddd5b8"/>
+                      <line x1="55" y1="18" x2="55" y2="194" stroke="#c0b79a" stroke-width=".8" stroke-dasharray="4,3" opacity=".5"/>
+                      <!-- Zone guides -->
+                      <rect x="30" y="14" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="70" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="120" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="168" width="50" height="30" rx="15" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                    </svg>
+                    <button class="pos-hotspot" style="left:50%;top:13%" onclick="openPosModal('05','الكم الأيمن 1','Right Sleeve 1')">
+                      <div class="ph-btn" id="hs-05"><span class="ph-num">05</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:36%" onclick="openPosModal('06','الكم الأيمن 2','Right Sleeve 2')">
+                      <div class="ph-btn" id="hs-06"><span class="ph-num">06</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:57%" onclick="openPosModal('07','الكم الأيمن 3','Right Sleeve 3')">
+                      <div class="ph-btn" id="hs-07"><span class="ph-num">07</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:77%" onclick="openPosModal('08','الكم الأيمن 4','Right Sleeve 4')">
+                      <div class="ph-btn" id="hs-08"><span class="ph-num">08</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                  </div>
+                </div>
+                <!-- LEFT SLEEVE -->
+                <div class="jd2-sleeve-col">
+                  <div class="jd2-sleeve-col-lbl">الكم الأيسر · LS</div>
+                  <div class="jd2-svg-wrap svs">
+                    <svg viewBox="0 0 110 245" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M22,18 Q55,8 88,18 L84,198 Q55,208 26,198 Z" fill="#ddd5b8"/>
+                      <path d="M88,18 Q102,28 98,55 L86,52 Q90,35 78,25 Z" fill="#c8bfa2"/>
+                      <rect x="24" y="194" width="62" height="16" rx="7" fill="#ddd5b8"/>
+                      <line x1="55" y1="18" x2="55" y2="194" stroke="#c0b79a" stroke-width=".8" stroke-dasharray="4,3" opacity=".5"/>
+                      <rect x="30" y="14" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="70" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="120" width="50" height="36" rx="18" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                      <rect x="30" y="168" width="50" height="30" rx="15" fill="rgba(201,168,76,.07)" stroke="rgba(201,168,76,.25)" stroke-width="1" stroke-dasharray="3,2"/>
+                    </svg>
+                    <button class="pos-hotspot" style="left:50%;top:13%" onclick="openPosModal('09','الكم الأيسر 1','Left Sleeve 1')">
+                      <div class="ph-btn" id="hs-09"><span class="ph-num">09</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:36%" onclick="openPosModal('10','الكم الأيسر 2','Left Sleeve 2')">
+                      <div class="ph-btn" id="hs-10"><span class="ph-num">10</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:57%" onclick="openPosModal('11','الكم الأيسر 3','Left Sleeve 3')">
+                      <div class="ph-btn" id="hs-11"><span class="ph-num">11</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                    <button class="pos-hotspot" style="left:50%;top:77%" onclick="openPosModal('12','الكم الأيسر 4','Left Sleeve 4')">
+                      <div class="ph-btn" id="hs-12"><span class="ph-num">12</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── BACK VIEW ── -->
+            <div class="jd2-view" id="jdv-back">
+              <div class="jd2-view-title">BACK VIEW — الخلف</div>
+              <div class="jd2-svg-wrap svf">
+                <svg viewBox="0 0 200 245" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M52,52 L10,68 L6,192 L44,198 L52,118" fill="#ddd5b8"/>
+                  <path d="M148,52 L190,68 L194,192 L156,198 L148,118" fill="#ddd5b8"/>
+                  <path d="M52,50 L148,50 L152,212 L48,212 Z" fill="#1c3566"/>
+                  <rect x="76" y="42" width="48" height="14" rx="7" fill="#ddd5b8"/>
+                  <rect x="6" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="156" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="48" y="202" width="104" height="14" rx="5" fill="#ddd5b8"/>
+                  <!-- Guide zones -->
+                  <rect x="56" y="51" width="88" height="14" rx="4" fill="rgba(201,168,76,.12)" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="5,3" opacity=".9"/>
+                  <rect x="56" y="70" width="88" height="100" rx="8" fill="rgba(201,168,76,.05)" stroke="rgba(201,168,76,.3)" stroke-width="1" stroke-dasharray="5,3"/>
+                  <rect x="56" y="176" width="88" height="22" rx="5" fill="rgba(201,168,76,.05)" stroke="rgba(201,168,76,.3)" stroke-width="1" stroke-dasharray="5,3"/>
+                </svg>
+                <button class="pos-hotspot" style="left:50%;top:25%" onclick="openPosModal('13','أعلى الظهر','Back Top')">
+                  <div class="ph-btn ph-btn-rect" id="hs-13"><span class="ph-num" style="color:#C9A84C">13</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+                <button class="pos-hotspot" style="left:50%;top:52%" onclick="openPosModal('03','الظهر الرئيسي','Main Back')">
+                  <div class="ph-btn ph-btn-rect" id="hs-03"><span class="ph-num">03</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+                <button class="pos-hotspot" style="left:50%;top:78%" onclick="openPosModal('04','اسم العائلة','Family Name')">
+                  <div class="ph-btn ph-btn-rect" id="hs-04"><span class="ph-num">04</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+              </div>
+            </div>
+
+            <!-- ── INSIDE VIEW ── -->
+            <div class="jd2-view" id="jdv-inside">
+              <div class="jd2-view-title">INSIDE — الداخل</div>
+              <div class="jd2-svg-wrap svf">
+                <svg viewBox="0 0 200 245" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M52,50 L148,50 L152,212 L48,212 Z" fill="#f0ece3" stroke="#ddd5b8" stroke-width="1.5"/>
+                  <path d="M52,52 L10,68 L6,192 L44,198 L52,118" fill="#e8e3d5" stroke="#ddd5b8" stroke-width="1"/>
+                  <path d="M148,52 L190,68 L194,192 L156,198 L148,118" fill="#e8e3d5" stroke="#ddd5b8" stroke-width="1"/>
+                  <path d="M82,50 Q100,34 118,50 L112,62 Q100,48 88,62 Z" fill="#ddd5b8"/>
+                  <line x1="100" y1="54" x2="100" y2="210" stroke="#c0b79a" stroke-width="1" stroke-dasharray="4,3" opacity=".5"/>
+                  <rect x="65" y="118" width="56" height="44" rx="5" fill="rgba(201,168,76,.12)" stroke="#C9A84C" stroke-width="1.5" stroke-dasharray="5,3"/>
+                  <path d="M65,118 Q93,112 121,118" fill="none" stroke="#C9A84C" stroke-width="1.5"/>
+                  <text x="93" y="144" font-family="Arial" font-size="18" fill="#C9A84C" opacity=".5">📷</text>
+                  <text x="100" y="100" text-anchor="middle" font-family="Arial" font-size="8" fill="#7a9ab5" opacity=".7" font-weight="bold">INSIDE</text>
+                  <rect x="6" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="156" y="186" width="38" height="14" rx="6" fill="#ddd5b8"/>
+                  <rect x="48" y="202" width="104" height="14" rx="5" fill="#ddd5b8"/>
+                </svg>
+                <button class="pos-hotspot" style="left:50%;top:56%" onclick="openPosModal('14','داخل الجاكيت','Inside Jacket')">
+                  <div class="ph-btn" id="hs-14"><span class="ph-num" style="color:#C9A84C">14</span><img class="ph-img" src="" alt=""><span class="ph-text"></span></div>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ── PART 3 ── -->
+        <div class="part-label" style="margin-top:18px">
+          <div class="pln">٣</div>
+          <div class="pli"><div class="pla">صورة الجاكيت الكاملة مع الأرقام</div><div class="ple">Full Jacket Overview — Green = filled position</div></div>
+        </div>
+        <div class="mini-jacket-overview">
+          <div class="mjo-header">
+            <div class="mjo-htitle">
+              <span class="mjo-title-ar">نظرة عامة على المواضع</span>
+              <span class="mjo-title-en">Position Overview</span>
+            </div>
+            <div class="mjo-legend">
+              <span><span class="mjo-legend-dot" style="background:var(--green)"></span>تم التعبئة</span>
+              <span><span class="mjo-legend-dot" style="background:#ddd"></span>فارغ</span>
+            </div>
+          </div>
+          <div class="mjo-grid">
+            <!-- Front -->
+            <div class="mjo-panel" style="justify-content:flex-start;padding-top:6px">
+              <div class="mjo-panel-lbl">الأمام<br>Front</div>
+              <div class="mjo-positions" style="flex-direction:column;align-items:center;gap:5px;margin-top:2px">
+                <div class="mjo-badge empty" id="mjo-01">01</div>
+                <div class="mjo-badge empty" id="mjo-02">02</div>
+              </div>
+            </div>
+            <!-- Right Sleeve -->
+            <div class="mjo-panel">
+              <div class="mjo-panel-lbl">الكم الأيمن<br>Right Sleeve</div>
+              <div class="mjo-positions">
+                <div class="mjo-badge empty" id="mjo-05">05</div>
+                <div class="mjo-badge empty" id="mjo-06">06</div>
+                <div class="mjo-badge empty" id="mjo-07">07</div>
+                <div class="mjo-badge empty" id="mjo-08">08</div>
+              </div>
+            </div>
+            <!-- Back -->
+            <div class="mjo-panel">
+              <div class="mjo-panel-lbl">الخلف<br>Back</div>
+              <div class="mjo-positions">
+                <div class="mjo-badge empty" id="mjo-03">03</div>
+                <div class="mjo-badge empty" id="mjo-04">04</div>
+                <div class="mjo-badge empty" id="mjo-13" style="border-color:#C9A84C;font-size:.5rem">13</div>
+              </div>
+            </div>
+            <!-- Left Sleeve -->
+            <div class="mjo-panel">
+              <div class="mjo-panel-lbl">الكم الأيسر<br>Left Sleeve</div>
+              <div class="mjo-positions">
+                <div class="mjo-badge empty" id="mjo-09">09</div>
+                <div class="mjo-badge empty" id="mjo-10">10</div>
+                <div class="mjo-badge empty" id="mjo-11">11</div>
+                <div class="mjo-badge empty" id="mjo-12">12</div>
+              </div>
+            </div>
+            <!-- Inside -->
+            <div class="mjo-panel">
+              <div class="mjo-panel-lbl">داخل الجاكيت<br>Inside</div>
+              <div class="mjo-positions">
+                <div class="mjo-badge empty" id="mjo-14" style="border-color:#C9A84C;color:#C9A84C">14</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="sdiv" style="margin:18px 0">
+
+        <!-- Preview -->
+        <div class="preview-card" id="preview-card">
+          <div class="preview-card-hdr">
+            <span class="pch-ar">👁 معاينة الجاكيت</span>
+            <span class="pch-en">Jacket Preview</span>
+          </div>
+          <div class="preview-card-body" dir="ltr">
+            <div class="pv-group">
+              <div class="pv-group-hdr"><span>Shared</span></div>
+              <div class="pv-row"><span class="pv-k">Body Color</span><span class="pv-v" id="pv-body-color">—</span></div>
+              <div class="pv-row"><span class="pv-k">Body Type</span><span class="pv-v" id="pv-body-mat">—</span></div>
+              <div class="pv-row"><span class="pv-k">Sleeves Color</span><span class="pv-v" id="pv-slv-color">—</span></div>
+              <div class="pv-row"><span class="pv-k">Sleeves Type</span><span class="pv-v" id="pv-slv-mat">—</span></div>
+              <div class="pv-row"><span class="pv-k">Rib</span><span class="pv-v" id="pv-collar">—</span></div>
+            </div>
+            <div class="pv-group">
+              <div class="pv-group-hdr"><span>Individual</span></div>
+              <div class="pv-row"><span class="pv-k">Name</span><span class="pv-v" id="pv-name">—</span></div>
+              <div class="pv-row"><span class="pv-k">M &amp; F</span><span class="pv-v" id="pv-gender">—</span></div>
+              <div class="pv-row"><span class="pv-k">Size</span><span class="pv-v" id="pv-size">—</span></div>
+              <div class="pv-row"><span class="pv-k">Embroidery Locations</span><span class="pv-v" id="pv-pos-count">0 / 14</span></div>
+              <div class="pv-positions" id="pv-positions"></div>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn-save-next" onclick="saveAndNext()">💾 &nbsp; حفظ والانتقال للتالي &nbsp;/&nbsp; Save &amp; Next</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ SCREEN 3: PRINT ══════ -->
+<div id="screen-print">
+  <div class="print-toolbar">
+    <h3>🖨️ طباعة جميع الطلبات / Print All Orders</h3>
+    <button class="btn-back-forms" onclick="backToForms()">← رجوع</button>
+    <button class="btn-do-print" onclick="window.print()">🖨️ طباعة / PDF</button>
+  </div>
+  <div class="print-page" id="print-page"></div>
+</div>
+
+<!-- ══════ EXPORT MODAL ══════ -->
+<div class="export-modal" id="export-modal">
+  <div class="export-modal-bg" onclick="closeExportModal()"></div>
+  <div class="export-modal-box">
+    <button class="emb-close" onclick="closeExportModal()">✕</button>
+    <div class="emb-title">📤 تصدير الطلب / Export Order</div>
+    <div class="emb-sub">اختر صيغة التصدير • Choose export format</div>
+    <div class="export-options">
+      <button class="export-opt" onclick="saveFormToDevice()">
+        <span class="eo-ico">💾</span>
+        <div class="eo-info">
+          <div class="eo-title">حفظ النموذج</div>
+          <div class="eo-sub">Save Form — يحفظ في جهازك مع كافة البيانات والصور</div>
+        </div>
+      </button>
+      <button class="export-opt" onclick="buildPptx()">
+        <span class="eo-ico">📊</span>
+        <div class="eo-info">
+          <div class="eo-title">PowerPoint / Keynote</div>
+          <div class="eo-sub">ملف .pptx — عرض كامل: غلاف + ملخص + صفحتان لكل جاكيت</div>
+        </div>
+      </button>
+      <button class="export-opt" onclick="exportToPdf()">
+        <span class="eo-ico">📄</span>
+        <div class="eo-info">
+          <div class="eo-title">PDF</div>
+          <div class="eo-sub">طباعة أو حفظ كـ PDF</div>
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════ LOADING OVERLAY ══════ -->
+<div class="loading-overlay" id="loading-overlay">
+  <div class="loading-spinner"></div>
+  <div class="loading-text" id="loading-text">جارٍ التصدير...</div>
+</div>
+
+<!-- ══════ SAVED STATE ══════ -->
+<script id="saved-state" type="application/json">null</script>
+
+<!-- ══════ POSITION MODAL ══════ -->
+<div class="pos-modal" id="pos-modal">
+  <div class="pos-modal-bg" onclick="closePosModal()"></div>
+  <div class="pos-modal-box">
+    <div class="pmb-header">
+      <div class="pmb-pos-info">
+        <div class="pmb-badge" id="pm-badge">01</div>
+        <div>
+          <div class="pmb-ar" id="pm-ar">صدر يسار</div>
+          <div class="pmb-en" id="pm-en">Left Chest</div>
+        </div>
+      </div>
+      <button class="pmb-close" onclick="closePosModal()">✕</button>
+    </div>
+    <div class="pmb-body">
+      <!-- Image upload -->
+      <div class="pmb-section">
+        <div class="pmb-section-hdr">
+          <span class="s-ar">📷 رفع صورة</span>
+          <span class="s-en">Upload Image</span>
+        </div>
+        <div class="pmb-img-drop" id="pm-drop">
+          <input type="file" id="pm-file" accept="image/*" onchange="pmHandleFile(this)">
+          <div class="pmb-drop-content" id="pm-drop-content">
+            <div class="pmb-drop-icon">🖼️</div>
+            <div class="pmb-drop-ar">اضغط لرفع صورة</div>
+            <div class="pmb-drop-en">Click to upload image</div>
+          </div>
+          <img class="pmb-img-full" id="pm-preview" src="" alt="">
+        </div>
+        <button class="pmb-clear-img" id="pm-clear-img" onclick="pmClearImg()">🗑️ حذف الصورة / Remove Image</button>
+      </div>
+      <!-- OR divider (hidden for pos 14) -->
+      <div class="pmb-or" id="pm-or-div">
+        <hr><span>— أو كتابة اسم / Or type a name —</span><hr>
+      </div>
+      <!-- Text / name input (hidden for pos 14) -->
+      <div class="pmb-section" id="pm-text-section">
+        <div class="pmb-section-hdr">
+          <span class="s-ar">✏️ اسم أو نص</span>
+          <span class="s-en">Name / Text</span>
+        </div>
+        <input type="text" id="pm-text" placeholder="مثال: أحمد محمد، رقم الطالب..." maxlength="60">
+      </div>
+      <!-- Note -->
+      <div class="pmb-section">
+        <div class="pmb-section-hdr">
+          <span class="s-ar">📝 ملاحظات</span>
+          <span class="s-en">Notes</span>
+        </div>
+        <textarea id="pm-note" placeholder="أي تعليمات إضافية للتطريز..."></textarea>
+      </div>
+    </div>
+    <div class="pmb-footer">
+      <button class="pmb-save" onclick="savePosModal()">✅ حفظ / Save</button>
+      <button class="pmb-cancel" onclick="closePosModal()">إلغاء / Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ══════ STATE ══════
+const S = {
+  total:5, current:1,
+  shared:{
+    phone:'', date:'', orderNum:'',
+    bodyColor:'',bodyMat:'',slvColor:'',slvMat:'',collarType:'',collarMain:'',collarStripe:''
+  },
+  jackets:{}
+};
+
+// ── Restore saved state if present
+(function(){
+  try{
+    const saved=JSON.parse(document.getElementById('saved-state').textContent);
+    if(saved&&saved.total){
+      Object.assign(S,saved);
+    }
+  }catch(e){}
+})();
+
+const POS_GROUPS = {
+  front: [
+    {n:'01', ar:'صدر يمين',      en:'Right Chest'},
+    {n:'02', ar:'صدر يسار',      en:'Left Chest'}
+  ],
+  back: [
+    {n:'03', ar:'الظهر الرئيسي', en:'Main Back'},
+    {n:'04', ar:'اسم العائلة',   en:'Family Name'},
+    {n:'13', ar:'أعلى الظهر',    en:'Back Top'}
+  ],
+  right: [
+    {n:'05', ar:'الكم الأيمن 1', en:'Right Sleeve 1'},
+    {n:'06', ar:'الكم الأيمن 2', en:'Right Sleeve 2'},
+    {n:'07', ar:'الكم الأيمن 3', en:'Right Sleeve 3'},
+    {n:'08', ar:'الكم الأيمن 4', en:'Right Sleeve 4'}
+  ],
+  left: [
+    {n:'09', ar:'الكم الأيسر 1', en:'Left Sleeve 1'},
+    {n:'10', ar:'الكم الأيسر 2', en:'Left Sleeve 2'},
+    {n:'11', ar:'الكم الأيسر 3', en:'Left Sleeve 3'},
+    {n:'12', ar:'الكم الأيسر 4', en:'Left Sleeve 4'}
+  ],
+  inside: [
+    {n:'14', ar:'داخل الجاكيت',  en:'Inside Jacket'}
+  ]
+};
+const ALL_POS = ['01','02','03','04','13','05','06','07','08','09','10','11','12','14'];
+
+// ══════ ORDER NUMBER ══════
+let _orderCounter=parseInt(localStorage.getItem('ghz_order_ctr')||'1');
+
+function generateOrderNum(){
+  const phone=(document.getElementById('sh-phone')?.value||'').replace(/\D/g,'');
+  const last4=phone.length>=4?phone.slice(-4):'????';
+  const now=new Date();
+  const dd=String(now.getDate()).padStart(2,'0');
+  const mm=String(now.getMonth()+1).padStart(2,'0');
+  const orderNum=`GH${dd}${mm}-${last4}`;
+  const el=document.getElementById('sh-order-num');
+  if(el) el.textContent=orderNum;
+  S.shared.phone=(document.getElementById('sh-phone')?.value||'').trim();
+  S.shared.orderNum=orderNum;
+}
+
+// ── Init date field on load
+(function(){
+  const el=document.getElementById('sh-date');
+  if(!el) return;
+  const d=new Date();
+  const dateStr=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  el.value=S.shared.date||dateStr;
+  if(!S.shared.date) S.shared.date=dateStr;
+  // Restore order num if already saved
+  if(S.shared.orderNum){
+    const el2=document.getElementById('sh-order-num');
+    if(el2) el2.textContent=S.shared.orderNum;
+  }
+  if(S.shared.phone){
+    const el3=document.getElementById('sh-phone');
+    if(el3) el3.value=S.shared.phone;
+  }
+})();
+
+// ══════ SCREEN 1 ══════
+function updateCount(v){
+  v = parseInt(v);
+  S.total = v;
+  document.getElementById('count-disp').innerHTML = `${v} <span>Jackets</span>`;
+  document.getElementById('count-slider').value = v;
+  // pct fills from left in DOM; scaleX(-1) visually reverses to fill from right
+  const pct = (v-5)/95*100;
+  document.getElementById('count-slider').style.background =
+    `linear-gradient(90deg,var(--accent) ${pct}%,var(--border) ${pct}%)`;
+  document.querySelectorAll('.qn').forEach(b=>{
+    b.classList.toggle('active', parseInt(b.textContent)===v);
+  });
+}
+function setCount(v){ updateCount(v); }
+document.getElementById('count-slider').addEventListener('input',function(){ updateCount(this.value); });
+
+function scrollToShared(){
+  document.getElementById('shared-card').scrollIntoView({behavior:'smooth'});
+}
+function saveSharedData(){
+  S.shared.phone       = (document.getElementById('sh-phone')?.value||'').trim();
+  S.shared.date        = (document.getElementById('sh-date')?.value||'').trim();
+  S.shared.bodyColor   = document.getElementById('sh-body-color').value.trim();
+  S.shared.bodyMat     = document.querySelector('input[name="sh-body-mat"]:checked')?.value||'';
+  S.shared.slvColor    = document.getElementById('sh-slv-color').value.trim();
+  S.shared.slvMat      = document.querySelector('input[name="sh-slv-mat"]:checked')?.value||'';
+  S.shared.collarType  = document.querySelector('input[name="sh-collar-t"]:checked')?.value||'';
+  S.shared.collarMain  = document.getElementById('sh-collar-main').value.trim();
+  S.shared.collarStripe= document.getElementById('sh-collar-stripe').value.trim();
+  generateOrderNum();
+}
+function loadSharedToForm(){
+  const sh=S.shared;
+  if(sh.phone){const el=document.getElementById('sh-phone');if(el)el.value=sh.phone;}
+  if(sh.date){const el=document.getElementById('sh-date');if(el)el.value=sh.date;}
+  if(sh.orderNum){const el=document.getElementById('sh-order-num');if(el)el.textContent=sh.orderNum;}
+  document.getElementById('sh-body-color').value=sh.bodyColor||'';
+  document.getElementById('sh-slv-color').value=sh.slvColor||'';
+  document.getElementById('sh-collar-main').value=sh.collarMain||'';
+  document.getElementById('sh-collar-stripe').value=sh.collarStripe||'';
+  ['sh-body-mat','sh-slv-mat','sh-collar-t'].forEach(name=>{
+    document.querySelectorAll(`input[name="${name}"]`).forEach(r=>r.checked=false);
+  });
+  if(sh.bodyMat){const r=document.querySelector(`input[name="sh-body-mat"][value="${sh.bodyMat}"]`);if(r){r.checked=true;updateMatColors('body',sh.bodyMat);document.getElementById('sh-body-color').value=sh.bodyColor||'';}}
+  if(sh.slvMat){const r=document.querySelector(`input[name="sh-slv-mat"][value="${sh.slvMat}"]`);if(r){r.checked=true;updateMatColors('slv',sh.slvMat);document.getElementById('sh-slv-color').value=sh.slvColor||'';}}
+  if(sh.collarType){
+    const r=document.querySelector(`input[name="sh-collar-t"][value="${sh.collarType}"]`);if(r)r.checked=true;
+    document.getElementById('sh-collar-extra').classList.add('show');
+    const str=document.getElementById('sh-collar-stripe');
+    if(str)str.style.display=sh.collarType==='Two Colors'?'block':'none';
+  }
+}
+function backToStart(){
+  saveCurrentForm();
+  loadSharedToForm();
+  document.getElementById('screen-forms').style.display='none';
+  document.getElementById('screen-start').style.display='block';
+  setTimeout(()=>document.getElementById('shared-card').scrollIntoView({behavior:'smooth'}),100);
+}
+function updateMatColors(part, type){
+  const isLeather = type === 'Leather';
+  const wrap = document.getElementById(part+'-color-wrap');
+  const swLeather = document.getElementById(part+'-sw-leather');
+  const swCotton  = document.getElementById(part+'-sw-cotton');
+  const colorInput = document.getElementById(part==='body'?'sh-body-color':'sh-slv-color');
+  const lbl = document.getElementById(part+'-color-lbl');
+  if(wrap) wrap.style.display = 'block';
+  if(swLeather) swLeather.style.display = isLeather ? 'contents' : 'none';
+  if(swCotton)  swCotton.style.display  = isLeather ? 'none' : 'contents';
+  if(lbl) lbl.textContent = isLeather ? 'Leather Colors' : 'Cotton & Beyond Colors';
+  if(colorInput) colorInput.value = '';
+  // clear active swatches
+  document.querySelectorAll('#'+(part==='body'?'sh-body-sw':'sh-slv-sw')+' .csw').forEach(s=>s.classList.remove('active'));
+}
+function openTermsModal(){
+  document.getElementById('terms-modal-overlay').classList.add('open');
+}
+function closeTermsModal(){
+  document.getElementById('terms-modal-overlay').classList.remove('open');
+}
+function acceptTerms(){
+  document.getElementById('terms-checkbox').checked=true;
+  closeTermsModal();
+}
+function startForms(){
+  // ── Validation
+  const missing=[];
+  if(!document.getElementById('sh-phone')?.value.trim()) missing.push('sh-phone');
+  if(!document.querySelector('input[name="sh-body-mat"]:checked')) missing.push('sh-bm-c');
+  if(!document.getElementById('sh-body-color')?.value.trim()) missing.push('sh-body-color');
+  if(!document.querySelector('input[name="sh-slv-mat"]:checked')) missing.push('sh-sm-c');
+  if(!document.getElementById('sh-slv-color')?.value.trim()) missing.push('sh-slv-color');
+  if(!document.querySelector('input[name="sh-collar-t"]:checked')) missing.push('sh-ct-1');
+  if(!document.getElementById('sh-collar-main')?.value.trim()) missing.push('sh-collar-main');
+  if(missing.length){
+    // highlight first missing field
+    const first=document.getElementById(missing[0]);
+    if(first){ first.style.outline='2px solid #e74694'; first.scrollIntoView({behavior:'smooth',block:'center'}); setTimeout(()=>first.style.outline='',2500); }
+    alert('يرجى تعبئة جميع الحقول المطلوبة (*) قبل المتابعة.\nPlease fill all required fields (*) before proceeding.');
+    return;
+  }
+  if(!document.getElementById('terms-checkbox')?.checked){
+    document.getElementById('terms-checkbox').closest('.terms-wrap').style.outline='2px solid #e74694';
+    document.getElementById('terms-checkbox').closest('.terms-wrap').scrollIntoView({behavior:'smooth',block:'center'});
+    setTimeout(()=>document.getElementById('terms-checkbox').closest('.terms-wrap').style.outline='',2000);
+    return;
+  }
+  saveSharedData();
+  if(!S.total) S.total=5;
+  for(let i=1;i<=S.total;i++){
+    if(!S.jackets[i]) S.jackets[i]={name:'',gender:'',size:'',notes:'',positions:{}};
+    ALL_POS.forEach(p=>{ if(!S.jackets[i].positions[p]) S.jackets[i].positions[p]={img:'',text:'',note:''}; });
+  }
+  S.current=1;
+  buildNav();
+  loadJacket(1);
+  document.getElementById('screen-start').style.display='none';
+  document.getElementById('screen-forms').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleSharedCollar(){
+  const val=document.querySelector('input[name="sh-collar-t"]:checked')?.value;
+  const inputs=document.getElementById('sh-collar-extra');
+  const stripe=document.getElementById('sh-collar-stripe');
+  inputs.classList.toggle('show',!!val);
+  if(stripe)stripe.style.display=val==='Two Colors'?'block':'none';
+}
+
+// ══════ POSITION MODAL ══════
+let _pmPos=null;
+function openPosModal(pos,ar,en){
+  _pmPos=pos;
+  const p=S.jackets[S.current]?.positions[pos]||{};
+  document.getElementById('pm-badge').textContent=pos;
+  document.getElementById('pm-ar').textContent=ar;
+  document.getElementById('pm-en').textContent=en;
+  // restore image
+  const preview=document.getElementById('pm-preview');
+  const dropContent=document.getElementById('pm-drop-content');
+  const clearBtn=document.getElementById('pm-clear-img');
+  const fileInput=document.getElementById('pm-file');
+  fileInput.value='';
+  if(p.img){
+    preview.src=p.img; preview.style.display='block';
+    dropContent.style.display='none'; clearBtn.style.display='block';
+  } else {
+    preview.src=''; preview.style.display='none';
+    dropContent.style.display='flex'; clearBtn.style.display='none';
+  }
+  // pos 14 (inside jacket): image + note only — hide text field
+  const isInside=pos==='14';
+  document.getElementById('pm-text-section').style.display=isInside?'none':'';
+  document.getElementById('pm-or-div').style.display=isInside?'none':'';
+  // restore text & note
+  document.getElementById('pm-text').value=p.text||'';
+  document.getElementById('pm-note').value=p.note||'';
+  document.getElementById('pos-modal').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function closePosModal(){
+  document.getElementById('pos-modal').classList.remove('active');
+  document.body.style.overflow='';
+  _pmPos=null;
+}
+function pmHandleFile(input){
+  const file=input.files[0];
+  if(!file) return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    const src=e.target.result;
+    document.getElementById('pm-preview').src=src;
+    document.getElementById('pm-preview').style.display='block';
+    document.getElementById('pm-drop-content').style.display='none';
+    document.getElementById('pm-clear-img').style.display='block';
+  };
+  reader.readAsDataURL(file);
+}
+function pmClearImg(){
+  document.getElementById('pm-preview').src='';
+  document.getElementById('pm-preview').style.display='none';
+  document.getElementById('pm-drop-content').style.display='flex';
+  document.getElementById('pm-clear-img').style.display='none';
+  document.getElementById('pm-file').value='';
+}
+function savePosModal(){
+  if(!_pmPos||!S.jackets[S.current]) return;
+  const imgSrc=document.getElementById('pm-preview').src;
+  const txt=document.getElementById('pm-text').value.trim();
+  const note=document.getElementById('pm-note').value.trim();
+  const pos=S.jackets[S.current].positions[_pmPos];
+  // Only store image if it's a valid data URL
+  pos.img=(imgSrc&&imgSrc.startsWith('data:'))?imgSrc:'';
+  pos.text=txt;
+  pos.note=note;
+  updateHotspot(_pmPos,pos);
+  updateMiniOverview();
+  updateJdBadges(S.jackets[S.current]);
+  updateStatus(S.current); updateNavDot(S.current);
+  closePosModal();
+}
+function updateHotspot(p,pos){
+  const btn=document.getElementById('hs-'+p);
+  if(!btn) return;
+  const hasImg=!!(pos.img&&pos.img.startsWith('data:'));
+  const hasText=!!pos.text;
+  const hasNote=!!pos.note;
+  btn.classList.toggle('has-data', hasImg||hasText||hasNote);
+  btn.classList.toggle('has-img', hasImg);
+  btn.classList.toggle('has-text', hasText&&!hasImg);
+  btn.classList.toggle('has-note', hasNote&&!hasImg&&!hasText);
+  const imgEl=btn.querySelector('.ph-img');
+  const txtEl=btn.querySelector('.ph-text');
+  if(imgEl) imgEl.src=hasImg?pos.img:'';
+  if(txtEl) txtEl.textContent=hasText?pos.text:'';
+}
+function updateAllHotspots(){
+  const j=S.jackets[S.current];
+  if(!j) return;
+  ALL_POS.forEach(p=>updateHotspot(p,j.positions[p]||{}));
+  updateJdBadges(j);
+}
+/* ── Jacket diagram tabs ── */
+function jdTab(btn){
+  document.querySelectorAll('.jd2-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.jd2-view').forEach(v=>v.classList.remove('active'));
+  btn.classList.add('active');
+  const view=btn.getAttribute('data-view');
+  const el=document.getElementById('jdv-'+view);
+  if(el) el.classList.add('active');
+}
+const JD_VIEWS={
+  front:['01','02'],
+  sleeves:['05','06','07','08','09','10','11','12'],
+  back:['13','03','04'],
+  inside:['14']
+};
+function updateJdBadges(j){
+  if(!j) return;
+  Object.entries(JD_VIEWS).forEach(([view,pos])=>{
+    const filled=pos.filter(p=>{const d=j.positions[p]||{};return!!(d.img||d.text||d.note)}).length;
+    const badge=document.getElementById('jdb-'+view);
+    if(!badge) return;
+    badge.textContent=filled+'/'+pos.length;
+    badge.className='jd2-badge'+(filled===pos.length?' full':filled>0?' partial':'');
+  });
+}
+
+// ══════ NAV ══════
+function buildNav(){
+  const nav=document.getElementById('nav-numbers');
+  nav.innerHTML='';
+  for(let i=1;i<=S.total;i++){
+    const btn=document.createElement('button');
+    btn.className='jnum';
+    btn.id='jn-'+i;
+    btn.innerHTML=`<span class="jnum-n">${i}</span><span class="jdot"></span>`;
+    btn.onclick=()=>goToJacket(i);
+    nav.appendChild(btn);
+  }
+  updateProgress();
+}
+function updateNavDot(i){
+  const btn=document.getElementById('jn-'+i);
+  if(!btn) return;
+  const j=S.jackets[i];
+  const ok=isComplete(j);
+  const partial=!ok&&hasSomeData(j);
+  btn.classList.toggle('done',ok);
+  btn.classList.toggle('partial',partial&&!ok);
+  updateProgress();
+}
+function isComplete(j){ return j&&j.name&&j.gender&&j.size; }
+function hasSomeData(j){ return j&&(j.name||j.gender||j.size); }
+
+function updateProgress(){
+  let done=0;
+  for(let i=1;i<=S.total;i++) if(isComplete(S.jackets[i])) done++;
+  const pct=S.total?Math.round(done/S.total*100):0;
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-text-ar').textContent=`${done} / ${S.total} مكتمل`;
+  document.getElementById('prog-text-pct').textContent=pct+'%';
+}
+function navigate(dir){
+  const next=S.current+dir;
+  if(next>=1&&next<=S.total) goToJacket(next);
+}
+function goToJacket(i){
+  saveCurrentForm();
+  S.current=i;
+  loadJacket(i);
+  const btn=document.getElementById('jn-'+i);
+  if(btn) btn.scrollIntoView({inline:'center',behavior:'smooth'});
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ══════ SAVE / LOAD ══════
+function saveCurrentForm(){
+  const i=S.current;
+  if(!S.jackets[i]) return;
+  const j=S.jackets[i];
+  j.name   = document.getElementById('f-name').value.trim();
+  j.gender = document.querySelector('input[name="gender"]:checked')?.value||'';
+  j.size   = document.querySelector('input[name="size"]:checked')?.value||'';
+  j.notes  = (document.getElementById('f-notes')?.value||'').trim();
+  updateStatus(i); updateNavDot(i);
+}
+function loadJacket(i){
+  const j=S.jackets[i];
+  document.getElementById('fc-num').textContent='الجاكيت #'+i;
+  document.getElementById('fc-num-en').textContent='Jacket #'+i;
+  document.getElementById('nav-title').textContent=`الجاكيت ${i} من ${S.total}`;
+  document.querySelectorAll('input[name="gender"],input[name="size"]').forEach(r=>r.checked=false);
+  document.getElementById('f-name').value=j.name||'';
+  const notesEl=document.getElementById('f-notes');
+  if(notesEl) notesEl.value=j.notes||'';
+  if(j.gender){const r=document.querySelector(`input[name="gender"][value="${j.gender}"]`);if(r)r.checked=true;}
+  if(j.size)  {const r=document.querySelector(`input[name="size"][value="${j.size}"]`);    if(r)r.checked=true;}
+  updateAllHotspots();
+  updateMiniOverview();
+  document.querySelectorAll('.jnum').forEach(b=>b.classList.remove('active'));
+  const ab=document.getElementById('jn-'+i);
+  if(ab) ab.classList.add('active');
+  updateStatus(i);
+  updatePreview(i);
+}
+
+// ── Mini overview update
+function updateMiniOverview(){
+  const j=S.jackets[S.current];
+  ALL_POS.forEach(p=>{
+    const el=document.getElementById('mjo-'+p);
+    if(!el) return;
+    const pos=j?.positions[p]||{};
+    const filled=!!(pos.img||pos.text||pos.note);
+    el.classList.toggle('filled',filled);
+    el.classList.toggle('empty',!filled);
+  });
+}
+function updateStatus(i){
+  const j=S.jackets[i];
+  const el=document.getElementById('fc-status');
+  if(!el) return;
+  if(isComplete(j)){el.textContent='✅ مكتمل';el.style.background='rgba(39,174,96,.2)';}
+  else if(hasSomeData(j)){el.textContent='🔶 جاري التعبئة';el.style.background='rgba(201,168,76,.2)';}
+  else{el.textContent='⬜ غير مكتمل';el.style.background='rgba(255,255,255,.1)';}
+}
+function updatePreview(i){
+  const sh=S.shared;
+  const j=S.jackets[i]||{};
+  const collarTxt=sh.collarType==='لونين'?`${sh.collarType}: ${sh.collarMain||'—'} + ${sh.collarStripe||'—'}`:sh.collarType?`${sh.collarType}: ${sh.collarMain||'—'}`:'—';
+  document.getElementById('pv-body-color').textContent=(sh.bodyColor&&sh.bodyMat)?`${sh.bodyColor} / ${sh.bodyMat}`:sh.bodyColor||'—';
+  document.getElementById('pv-body-mat').textContent=sh.bodyMat||'—';
+  document.getElementById('pv-slv-color').textContent=(sh.slvColor&&sh.slvMat)?`${sh.slvColor} / ${sh.slvMat}`:sh.slvColor||'—';
+  document.getElementById('pv-slv-mat').textContent=sh.slvMat||'—';
+  document.getElementById('pv-collar').textContent=collarTxt;
+  document.getElementById('pv-name').textContent=j.name||'—';
+  document.getElementById('pv-gender').textContent=j.gender||'—';
+  document.getElementById('pv-size').textContent=j.size||'—';
+  // Positions
+  const positions=j.positions||{};
+  const filled=ALL_POS.filter(p=>{const pos=positions[p]||{};return pos.img||pos.text||pos.note;});
+  document.getElementById('pv-pos-count').textContent=`${filled.length} / ${ALL_POS.length}`;
+  const pvPos=document.getElementById('pv-positions');
+  pvPos.innerHTML=ALL_POS.map(p=>{
+    const pos=positions[p]||{};
+    const has=!!(pos.img||pos.text||pos.note);
+    return `<div class="pvp${has?' has':''}">${p}</div>`;
+  }).join('');
+}
+function pickColor(fieldId,name,el,swatchGroup){
+  document.getElementById(fieldId).value=name;
+  document.querySelectorAll(`#${swatchGroup} .csw`).forEach(s=>s.classList.remove('active'));
+  el.classList.add('active');
+}
+function saveAndNext(){
+  saveCurrentForm();
+  if(S.current<S.total) navigate(1);
+  else alert(`✅ تم حفظ ${S.total} استمارة!\nاضغط على 🖨️ "طباعة الكل" لإخراج النسخة الكاملة`);
+}
+
+// ══════ EXPORT MODAL ══════
+function showExportModal(){
+  saveCurrentForm();
+  document.getElementById('export-modal').classList.add('active');
+  document.body.style.overflow='hidden';
+}
+function closeExportModal(){
+  document.getElementById('export-modal').classList.remove('active');
+  document.body.style.overflow='';
+}
+function showLoading(txt){
+  document.getElementById('loading-text').textContent=txt||'جارٍ التصدير...';
+  document.getElementById('loading-overlay').classList.add('active');
+}
+function hideLoading(){
+  document.getElementById('loading-overlay').classList.remove('active');
+}
+
+// ══════ EXPORT: SAVE FORM ══════
+function saveFormToDevice(){
+  closeExportModal();
+  saveCurrentForm();
+  // Increment order counter for next order
+  _orderCounter++;
+  localStorage.setItem('ghz_order_ctr',String(_orderCounter));
+  // Embed state into the saved-state script tag
+  const stateEl=document.getElementById('saved-state');
+  stateEl.textContent=JSON.stringify(S);
+  const html='<!DOCTYPE html>\n'+document.documentElement.outerHTML;
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=`gharZah_${S.shared.orderNum||'order'}.html`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+  // Reset saved-state so current session isn't dirty
+  stateEl.textContent='null';
+}
+
+// ══════ EXPORT: PDF ══════
+function exportToPdf(){
+  closeExportModal();
+  saveCurrentForm();
+  buildPrintPage();
+  document.getElementById('screen-forms').style.display='none';
+  document.getElementById('screen-print').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function backToForms(){
+  document.getElementById('screen-print').style.display='none';
+  document.getElementById('screen-forms').style.display='block';
+}
+
+// ══════ PURE-JS PPTX ENGINE ══════
+// CRC32
+const _crcT=(()=>{const t=new Uint32Array(256);for(let i=0;i<256;i++){let c=i;for(let j=0;j<8;j++)c=(c&1)?(c>>>1)^0xEDB88320:(c>>>1);t[i]=c>>>0;}return t;})();
+function _crc32(d){let c=0xFFFFFFFF;for(let i=0;i<d.length;i++)c=(c>>>8)^_crcT[(c^d[i])&0xFF];return(c^0xFFFFFFFF)>>>0;}
+function _u16(v){const b=new Uint8Array(2);new DataView(b.buffer).setUint16(0,v,true);return b;}
+function _u32(v){const b=new Uint8Array(4);new DataView(b.buffer).setUint32(0,v,true);return b;}
+function _cat(...a){const t=a.reduce((n,x)=>n+x.length,0),r=new Uint8Array(t);let o=0;for(const x of a){r.set(x,o);o+=x.length;}return r;}
+const _enc=new TextEncoder();
+function _s(s){return _enc.encode(String(s||''));}
+function _buildZip(files){
+  const entries=files.map(f=>({n:_s(f.name),d:f.data instanceof Uint8Array?f.data:_s(f.data)}));
+  const locals=[],offs=[];let off=0;
+  for(const e of entries){
+    offs.push(off);const crc=_crc32(e.d);
+    const lh=_cat(new Uint8Array([0x50,0x4B,0x03,0x04]),_u16(20),_u16(0),_u16(0),_u16(0),_u16(0),_u32(crc),_u32(e.d.length),_u32(e.d.length),_u16(e.n.length),_u16(0),e.n,e.d);
+    locals.push(lh);off+=lh.length;
+  }
+  const cdStart=off,cds=[];
+  for(let i=0;i<entries.length;i++){const e=entries[i];const crc=_crc32(e.d);cds.push(_cat(new Uint8Array([0x50,0x4B,0x01,0x02]),_u16(20),_u16(20),_u16(0),_u16(0),_u16(0),_u16(0),_u32(crc),_u32(e.d.length),_u32(e.d.length),_u16(e.n.length),_u16(0),_u16(0),_u16(0),_u16(0),_u32(0),_u32(offs[i]),e.n));}
+  const cd=_cat(...cds);
+  const eocd=_cat(new Uint8Array([0x50,0x4B,0x05,0x06]),_u16(0),_u16(0),_u16(entries.length),_u16(entries.length),_u32(cd.length),_u32(cdStart),_u16(0));
+  return _cat(...locals,cd,eocd);
+}
+function _esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+const _SW=12192000,_SH=6858000; // 16:9 EMU
+function _px(p){return Math.round(_SW*p/100);}
+function _py(p){return Math.round(_SH*p/100);}
+
+class _PptxSlide{
+  constructor(){this._shapes=[];this._images=[];this._id=2;}
+  _nid(){return this._id++;}
+  rect(x,y,w,h,fill,stroke){
+    const id=this._nid();
+    const f=fill?`<a:solidFill><a:srgbClr val="${fill}"/></a:solidFill>`:'<a:noFill/>';
+    const ln=stroke?`<a:ln><a:solidFill><a:srgbClr val="${stroke}"/></a:solidFill></a:ln>`:'<a:ln><a:noFill/></a:ln>';
+    this._shapes.push(`<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="r${id}"/><p:cNvSpPr><a:spLocks noGrp="1"/></p:cNvSpPr><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm><a:off x="${x}" y="${y}"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom>${f}${ln}</p:spPr><p:txBody><a:bodyPr/><a:lstStyle/><a:p/></p:txBody></p:sp>`);
+    return this;
+  }
+  text(txt,o={}){
+    const id=this._nid();
+    const x=o.x||0,y=o.y||0,w=o.w||_SW,h=o.h||_py(8);
+    const sz=Math.round((o.fontSize||14)*100);
+    const b=o.bold?'1':'0',col=o.color||'000000';
+    const al=o.align||'l',rtl=o.rtl?'1':'0';
+    let runs;
+    if(Array.isArray(txt)){
+      runs=txt.map(r=>`<a:r><a:rPr lang="ar-SA" altLang="en-US" b="${r.bold?1:0}" sz="${Math.round((r.fontSize||o.fontSize||14)*100)}" dirty="0"><a:solidFill><a:srgbClr val="${r.color||col}"/></a:solidFill></a:rPr><a:t>${_esc(r.text)}</a:t></a:r>`).join('');
+    }else{
+      runs=`<a:r><a:rPr lang="ar-SA" altLang="en-US" b="${b}" sz="${sz}" dirty="0"><a:solidFill><a:srgbClr val="${col}"/></a:solidFill></a:rPr><a:t>${_esc(txt)}</a:t></a:r>`;
+    }
+    this._shapes.push(`<p:sp><p:nvSpPr><p:cNvPr id="${id}" name="t${id}"/><p:cNvSpPr txBox="1"/><p:nvPr/></p:nvSpPr><p:spPr><a:xfrm><a:off x="${x}" y="${y}"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom><a:noFill/><a:ln><a:noFill/></a:ln></p:spPr><p:txBody><a:bodyPr anchor="ctr" anchorCtr="0"><a:normAutofit/></a:bodyPr><a:lstStyle/><a:p><a:pPr algn="${al}" rtl="${rtl}"/>${runs}</a:p></p:txBody></p:sp>`);
+    return this;
+  }
+  image(dataUrl,x,y,w,h){
+    if(!dataUrl) return this;
+    const m=dataUrl.match(/^data:([^;]+);base64,(.+)$/);
+    if(!m) return this;
+    const id=this._nid(),rIdN=this._images.length+2,rId=`rId${rIdN}`;
+    const mime=m[1],ext=(mime.includes('jpeg')||mime.includes('jpg'))?'jpg':'png';
+    const imgData=Uint8Array.from(atob(m[2]),c=>c.charCodeAt(0));
+    const imgName=`img${this._images.length+1}.${ext}`;
+    this._images.push({rId,name:imgName,data:imgData,mime});
+    this._shapes.push(`<p:pic><p:nvPicPr><p:cNvPr id="${id}" name="p${id}"/><p:cNvPicPr><a:picLocks noChangeAspect="1"/></p:cNvPicPr><p:nvPr/></p:nvPicPr><p:blipFill><a:blip r:embed="${rId}"/><a:stretch><a:fillRect/></a:stretch></p:blipFill><p:spPr><a:xfrm><a:off x="${x}" y="${y}"/><a:ext cx="${w}" cy="${h}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></p:spPr></p:pic>`);
+    return this;
+  }
+  _xml(){return`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><p:cSld><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${_SW}" cy="${_SH}"/><a:chOff x="0" y="0"/><a:chExt cx="${_SW}" cy="${_SH}"/></a:xfrm></p:grpSpPr>${this._shapes.join('')}</p:spTree></p:cSld></p:sld>`;}
+  _rels(){const ir=this._images.map(i=>`<Relationship Id="${i.rId}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="../media/${i.name}"/>`).join('');return`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout1.xml"/>${ir}</Relationships>`;}
+}
+
+class _PptxBuilder{
+  constructor(){this._slides=[];}
+  addSlide(){const s=new _PptxSlide();this._slides.push(s);return s;}
+  async save(fn){
+    const n=this._slides.length;
+    const files=[];
+    // Gather all image mime types for content types
+    const mimes=new Set();
+    this._slides.forEach(s=>s._images.forEach(i=>mimes.add(i.mime)));
+    const mimeTypes=[...mimes].map(m=>{const ext=(m.includes('jpeg')||m.includes('jpg'))?'jpg':'png';return`<Default Extension="${ext}" ContentType="${m}"/>`;}).join('');
+    const sldOverrides=this._slides.map((_,i)=>`<Override PartName="/ppt/slides/slide${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slide+xml"/>`).join('');
+    files.push({name:'[Content_Types].xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>${mimeTypes}<Override PartName="/ppt/presentation.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.presentation.main+xml"/><Override PartName="/ppt/slideMasters/slideMaster1.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slideMaster+xml"/><Override PartName="/ppt/slideLayouts/slideLayout1.xml" ContentType="application/vnd.openxmlformats-officedocument.presentationml.slideLayout+xml"/><Override PartName="/ppt/theme/theme1.xml" ContentType="application/vnd.openxmlformats-officedocument.theme+xml"/>${sldOverrides}<Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/><Override PartName="/docProps/app.xml" ContentType="application/vnd.openxmlformats-officedocument.extended-properties+xml"/></Types>`});
+    files.push({name:'_rels/.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="ppt/presentation.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/><Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/extended-properties" Target="docProps/app.xml"/></Relationships>`});
+    const sldIds=this._slides.map((_,i)=>`<p:sldId id="${256+i}" r:id="rId${10+i}"/>`).join('');
+    files.push({name:'ppt/presentation.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><p:presentation xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" saveSubsetFonts="1"><p:sldMasterIdLst><p:sldMasterId id="2147483648" r:id="rId1"/></p:sldMasterIdLst><p:sldIdLst>${sldIds}</p:sldIdLst><p:sldSz cx="${_SW}" cy="${_SH}" type="custom"/><p:notesSz cx="6858000" cy="9144000"/></p:presentation>`});
+    const sldRels2=this._slides.map((_,i)=>`<Relationship Id="rId${10+i}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slide" Target="slides/slide${i+1}.xml"/>`).join('');
+    files.push({name:'ppt/_rels/presentation.xml.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster" Target="slideMasters/slideMaster1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="theme/theme1.xml"/>${sldRels2}</Relationships>`});
+    files.push({name:'ppt/theme/theme1.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="gharZah"><a:themeElements><a:clrScheme name="gharZah"><a:dk1><a:sysClr lastClr="000000" val="windowText"/></a:dk1><a:lt1><a:sysClr lastClr="FFFFFF" val="window"/></a:lt1><a:dk2><a:srgbClr val="1B4470"/></a:dk2><a:lt2><a:srgbClr val="F0F3F7"/></a:lt2><a:accent1><a:srgbClr val="2B5C87"/></a:accent1><a:accent2><a:srgbClr val="C9A84C"/></a:accent2><a:accent3><a:srgbClr val="27AE60"/></a:accent3><a:accent4><a:srgbClr val="7D3486"/></a:accent4><a:accent5><a:srgbClr val="4BACC6"/></a:accent5><a:accent6><a:srgbClr val="E74C3C"/></a:accent6><a:hlink><a:srgbClr val="0563C1"/></a:hlink><a:folHlink><a:srgbClr val="954F72"/></a:folHlink></a:clrScheme><a:fontScheme name="gharZah"><a:majorFont><a:latin typeface="Calibri Light"/><a:ea typeface=""/><a:cs typeface=""/></a:majorFont><a:minorFont><a:latin typeface="Calibri"/><a:ea typeface=""/><a:cs typeface=""/></a:minorFont></a:fontScheme><a:fmtScheme name="gharZah"><a:fillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:fillStyleLst><a:lnStyleLst><a:ln w="6350"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="12700"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln><a:ln w="19050"><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:ln></a:lnStyleLst><a:effectStyleLst><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle><a:effectStyle><a:effectLst/></a:effectStyle></a:effectStyleLst><a:bgFillStyleLst><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill><a:solidFill><a:schemeClr val="phClr"/></a:solidFill></a:bgFillStyleLst></a:fmtScheme></a:themeElements></a:theme>`});
+    files.push({name:'ppt/slideMasters/slideMaster1.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><p:sldMaster xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><p:cSld><p:bg><p:bgPr><a:solidFill><a:srgbClr val="FFFFFF"/></a:solidFill></p:bgPr></p:bg><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr></p:spTree></p:cSld><p:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/><p:sldLayoutIdLst><p:sldLayoutId id="2147483649" r:id="rId1"/></p:sldLayoutIdLst></p:sldMaster>`});
+    files.push({name:'ppt/slideMasters/_rels/slideMaster1.xml.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="../theme/theme1.xml"/></Relationships>`});
+    files.push({name:'ppt/slideLayouts/slideLayout1.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><p:sldLayout xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" type="blank" preserve="1"><p:cSld name="Blank"><p:spTree><p:nvGrpSpPr><p:cNvPr id="1" name=""/><p:cNvGrpSpPr/><p:nvPr/></p:nvGrpSpPr><p:grpSpPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/><a:chOff x="0" y="0"/><a:chExt cx="0" cy="0"/></a:xfrm></p:grpSpPr></p:spTree></p:cSld><p:clrMapOvr><a:masterClrMapping/></p:clrMapOvr></p:sldLayout>`});
+    files.push({name:'ppt/slideLayouts/_rels/slideLayout1.xml.rels',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideMaster" Target="../slideMasters/slideMaster1.xml"/></Relationships>`});
+    files.push({name:'docProps/app.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Application>متجر غرزة</Application><Slides>${n}</Slides></Properties>`});
+    files.push({name:'docProps/core.xml',data:`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:creator>متجر غرزة</dc:creator><cp:lastModifiedBy>gharZah</cp:lastModifiedBy><dcterms:created xsi:type="dcterms:W3CDTF">${new Date().toISOString()}</dcterms:created></cp:coreProperties>`});
+    // Assign globally unique names to all images across all slides BEFORE generating rels
+    let _gImgIdx=0;
+    for(let i=0;i<this._slides.length;i++){
+      this._slides[i]._images.forEach(img=>{
+        _gImgIdx++;
+        img.name=`img${_gImgIdx}.${img.name.split('.').pop()}`;
+      });
+    }
+    for(let i=0;i<this._slides.length;i++){
+      const sl=this._slides[i],sn=i+1;
+      files.push({name:`ppt/slides/slide${sn}.xml`,data:sl._xml()});
+      files.push({name:`ppt/slides/_rels/slide${sn}.xml.rels`,data:sl._rels()});
+      sl._images.forEach(img=>files.push({name:`ppt/media/${img.name}`,data:img.data}));
+    }
+    const zip=_buildZip(files);
+    const blob=new Blob([zip],{type:'application/vnd.openxmlformats-officedocument.presentationml.presentation'});
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fn||'presentation.pptx';a.click();URL.revokeObjectURL(a.href);
+  }
+}
+
+// ══════ EXPORT: POWERPOINT ══════
+async function _jacketDiagramDataURL(){
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 418" font-family="Arial,Helvetica,sans-serif">
+  <rect width="380" height="418" fill="#F0F3F7"/>
+  <rect width="380" height="30" fill="#0A1E37"/>
+  <rect y="28" width="380" height="3" fill="#C9A84C"/>
+  <text x="190" y="20" text-anchor="middle" font-size="11" font-weight="bold" fill="white">Jacket Position Reference</text>
+  <rect x="6" y="34" width="172" height="16" rx="3" fill="#112B4E"/>
+  <text x="92" y="46" text-anchor="middle" font-size="9" font-weight="bold" fill="white">FRONT VIEW</text>
+  <rect x="202" y="34" width="172" height="16" rx="3" fill="#122E4D"/>
+  <text x="288" y="46" text-anchor="middle" font-size="9" font-weight="bold" fill="white">BACK VIEW</text>
+  <path d="M18,74 Q28,60 46,58 L72,68 L86,56 L100,68 L126,58 Q144,60 152,74 L152,182 L18,182 Z" fill="#D5E3EF" stroke="#112B4E" stroke-width="2"/>
+  <path d="M72,68 L86,86 L100,68 Q86,62 72,68 Z" fill="#B8CDE0" stroke="#112B4E" stroke-width="1.5"/>
+  <line x1="86" y1="86" x2="86" y2="182" stroke="#112B4E" stroke-width="0.8" stroke-dasharray="3,3" opacity="0.5"/>
+  <circle cx="60" cy="116" r="16" fill="#112B4E"/>
+  <text x="60" y="121" text-anchor="middle" font-size="12" font-weight="bold" fill="white">01</text>
+  <circle cx="112" cy="116" r="16" fill="#112B4E"/>
+  <text x="112" y="121" text-anchor="middle" font-size="12" font-weight="bold" fill="white">02</text>
+  <text x="60" y="138" text-anchor="middle" font-size="7" fill="#0A1E37" font-weight="bold">Right Chest</text>
+  <text x="112" y="138" text-anchor="middle" font-size="7" fill="#0A1E37" font-weight="bold">Left Chest</text>
+  <line x1="188" y1="32" x2="188" y2="190" stroke="#C5D4E2" stroke-width="1.5"/>
+  <path d="M210,74 Q220,60 238,58 L264,63 L282,56 L300,63 L322,58 Q340,60 350,74 L350,182 L210,182 Z" fill="#C5D5E5" stroke="#112B4E" stroke-width="2"/>
+  <rect x="264" y="56" width="36" height="12" rx="4" fill="#A8C0D8" stroke="#112B4E" stroke-width="1.5"/>
+  <circle cx="282" cy="80" r="14" fill="#C9A84C"/>
+  <text x="282" y="85" text-anchor="middle" font-size="12" font-weight="bold" fill="white">13</text>
+  <text x="282" y="100" text-anchor="middle" font-size="6.5" fill="#7A6020" font-weight="bold">Back Top</text>
+  <circle cx="282" cy="126" r="18" fill="#0A1E37"/>
+  <text x="282" y="131" text-anchor="middle" font-size="13" font-weight="bold" fill="white">03</text>
+  <text x="282" y="150" text-anchor="middle" font-size="6.5" fill="#0A1E37" font-weight="bold">Main Back</text>
+  <circle cx="282" cy="172" r="13" fill="#112B4E"/>
+  <text x="282" y="177" text-anchor="middle" font-size="11" font-weight="bold" fill="white">04</text>
+  <text x="282" y="191" text-anchor="middle" font-size="6" fill="#0A1E37" font-weight="bold">Family Name</text>
+  <rect x="0" y="194" width="380" height="2" fill="#C9A84C" opacity="0.7"/>
+  <rect x="6" y="200" width="134" height="14" rx="3" fill="#112B4E"/>
+  <text x="73" y="211" text-anchor="middle" font-size="8" font-weight="bold" fill="white">RIGHT SLEEVE</text>
+  <rect x="6" y="216" width="336" height="34" rx="7" fill="#C5D5E5" stroke="#112B4E" stroke-width="1.5"/>
+  <path d="M342,216 L342,250 L372,242 L372,224 Z" fill="#A8BECE" stroke="#112B4E" stroke-width="1.5"/>
+  <circle cx="42" cy="233" r="13" fill="#112B4E"/><text x="42" y="238" text-anchor="middle" font-size="11" font-weight="bold" fill="white">05</text>
+  <circle cx="120" cy="233" r="13" fill="#112B4E"/><text x="120" y="238" text-anchor="middle" font-size="11" font-weight="bold" fill="white">06</text>
+  <circle cx="198" cy="233" r="13" fill="#112B4E"/><text x="198" y="238" text-anchor="middle" font-size="11" font-weight="bold" fill="white">07</text>
+  <circle cx="276" cy="233" r="13" fill="#112B4E"/><text x="276" y="238" text-anchor="middle" font-size="11" font-weight="bold" fill="white">08</text>
+  <text x="42" y="259" text-anchor="middle" font-size="6.5" fill="#0A1E37">RS-1</text>
+  <text x="120" y="259" text-anchor="middle" font-size="6.5" fill="#0A1E37">RS-2</text>
+  <text x="198" y="259" text-anchor="middle" font-size="6.5" fill="#0A1E37">RS-3</text>
+  <text x="276" y="259" text-anchor="middle" font-size="6.5" fill="#0A1E37">RS-4</text>
+  <rect x="6" y="266" width="134" height="14" rx="3" fill="#122E4D"/>
+  <text x="73" y="277" text-anchor="middle" font-size="8" font-weight="bold" fill="white">LEFT SLEEVE</text>
+  <rect x="6" y="282" width="336" height="34" rx="7" fill="#D5E3EF" stroke="#112B4E" stroke-width="1.5"/>
+  <path d="M342,282 L342,316 L372,308 L372,290 Z" fill="#BCCEDE" stroke="#112B4E" stroke-width="1.5"/>
+  <circle cx="42" cy="299" r="13" fill="#122E4D"/><text x="42" y="304" text-anchor="middle" font-size="11" font-weight="bold" fill="white">09</text>
+  <circle cx="120" cy="299" r="13" fill="#122E4D"/><text x="120" y="304" text-anchor="middle" font-size="11" font-weight="bold" fill="white">10</text>
+  <circle cx="198" cy="299" r="13" fill="#122E4D"/><text x="198" y="304" text-anchor="middle" font-size="11" font-weight="bold" fill="white">11</text>
+  <circle cx="276" cy="299" r="13" fill="#122E4D"/><text x="276" y="304" text-anchor="middle" font-size="11" font-weight="bold" fill="white">12</text>
+  <text x="42" y="325" text-anchor="middle" font-size="6.5" fill="#0A1E37">LS-1</text>
+  <text x="120" y="325" text-anchor="middle" font-size="6.5" fill="#0A1E37">LS-2</text>
+  <text x="198" y="325" text-anchor="middle" font-size="6.5" fill="#0A1E37">LS-3</text>
+  <text x="276" y="325" text-anchor="middle" font-size="6.5" fill="#0A1E37">LS-4</text>
+  <rect x="0" y="332" width="380" height="2" fill="#C9A84C" opacity="0.7"/>
+  <rect x="6" y="336" width="134" height="14" rx="3" fill="#122E4D"/>
+  <text x="73" y="347" text-anchor="middle" font-size="8" font-weight="bold" fill="white">INSIDE JACKET</text>
+  <rect x="6" y="354" width="368" height="46" rx="8" fill="#E8F1F8" stroke="#112B4E" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <circle cx="88" cy="377" r="17" fill="#122E4D"/>
+  <text x="88" y="382" text-anchor="middle" font-size="13" font-weight="bold" fill="white">14</text>
+  <text x="200" y="375" font-size="10" fill="#0A1E37" font-weight="bold">Inside Jacket</text>
+  <text x="200" y="390" font-size="8" fill="#6B8099">Interior lining area</text>
+  <rect y="408" width="380" height="10" fill="#0A1E37"/>
+  <rect y="406" width="380" height="3" fill="#C9A84C"/>
+  <text x="190" y="416" text-anchor="middle" font-size="7" fill="#A8C4DC">gharZah Store  •  Position Reference</text>
+</svg>`;
+  return new Promise(resolve=>{
+    const blob=new Blob([svg],{type:'image/svg+xml'});
+    const url=URL.createObjectURL(blob);
+    const img=new Image();
+    img.onload=()=>{
+      const c=document.createElement('canvas');
+      c.width=380;c.height=418;
+      c.getContext('2d').drawImage(img,0,0);
+      URL.revokeObjectURL(url);
+      resolve(c.toDataURL('image/png'));
+    };
+    img.onerror=()=>{URL.revokeObjectURL(url);resolve(null);};
+    img.src=url;
+  });
+}
+
+async function buildPptx(){
+  closeExportModal();
+  saveCurrentForm();
+  showLoading('جارٍ بناء شرائح PowerPoint...');
+  await new Promise(r=>setTimeout(r,30));
+  try{
+    await _doBuildPptx();
+  }catch(e){
+    console.error(e);
+    alert('حدث خطأ: '+e.message);
+  }
+  hideLoading();
+}
+
+async function _doBuildPptx(){
+  const sh=S.shared;
+  const SIZES=['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'];
+  const W=_SW,H=_SH;
+  function x(p){return _px(p);} function y(p){return _py(p);}
+  function w(p){return _px(p);} function h(p){return _py(p);}
+
+  // Position names (EN only, with dash format)
+  const posNames={
+    '01':'Front Jacket — Right Chest',  '02':'Front Jacket — Left Chest',
+    '03':'Back Jacket — Main Back',     '04':'Back Jacket — Family Name',
+    '05':'Right Sleeve — 1',            '06':'Right Sleeve — 2',
+    '07':'Right Sleeve — 3',            '08':'Right Sleeve — 4',
+    '09':'Left Sleeve — 1',             '10':'Left Sleeve — 2',
+    '11':'Left Sleeve — 3',             '12':'Left Sleeve — 4',
+    '13':'Back Jacket — Top',           '14':'Inside Jacket'
+  };
+  // PPTX position order: numerical 01–12, then 13, then 14
+  const PPTX_POS=['01','02','03','04','05','06','07','08','09','10','11','12','13','14'];
+
+  // Last 4 digits of phone
+  const phoneRaw=(sh.phone||'').replace(/\D/g,'');
+  const last4=phoneRaw.length>=4?phoneRaw.slice(-4):'';
+
+  // Size counts
+  const sizeCounts={};
+  SIZES.forEach(s=>sizeCounts[s]={boys:0,girls:0});
+  let totalBoys=0,totalGirls=0;
+  for(let i=1;i<=S.total;i++){
+    const j=S.jackets[i]; if(!j||!j.size) continue;
+    if(j.gender==='أولاد'||j.gender==='Boys'){sizeCounts[j.size].boys++;totalBoys++;}
+    else if(j.gender==='بنات'||j.gender==='Girls'){sizeCounts[j.size].girls++;totalGirls++;}
+  }
+  const collarVal=sh.collarType==='Two Colors'||sh.collarType==='لونين'
+    ?`Two Colors: ${sh.collarMain||'—'} + ${sh.collarStripe||'—'}`
+    :sh.collarType?`One Color: ${sh.collarMain||'—'}`:'—';
+
+  // Generate jacket diagram
+  const diagDataURL=await _jacketDiagramDataURL();
+
+  const prs=new _PptxBuilder();
+  const BLUE='2B5C87',DBLUE='1B4470',XBLUE='122E4D';
+  const GOLD='C9A84C',WHITE='FFFFFF',LGRAY='F0F3F7',DGRAY='6B8099';
+  const GREEN='27AE60',TEXT='1E2D3D';
+
+  // ── SLIDE 1: COVER (improved design)
+  const s1=prs.addSlide();
+  s1.rect(0,0,W,H,XBLUE);
+  // Top & bottom gold bars
+  s1.rect(0,0,W,h(2),GOLD);
+  s1.rect(0,h(98),W,h(2),GOLD);
+  // Decorative side accents
+  s1.rect(0,h(2),w(0.8),h(96),DBLUE);
+  s1.rect(W-w(0.8),h(2),w(0.8),h(96),DBLUE);
+  // Logo / Brand
+  s1.text('gharZah',{x:0,y:h(12),w:W,h:h(20),fontSize:80,color:WHITE,align:'ctr',bold:true});
+  s1.text('متجر غرزة  •  gharZah Store',{x:0,y:h(33),w:W,h:h(7),fontSize:16,color:GOLD,align:'ctr',bold:true,rtl:true});
+  // Gold separator
+  s1.rect(x(28),y(42),w(44),h(0.5),GOLD);
+  // Order number card
+  s1.rect(x(30),y(45),w(40),h(22),'1A3A5C');
+  s1.rect(x(30),y(45),w(40),h(0.8),GOLD);
+  s1.text('Order Number',{x:x(30),y:y(46.5),w:w(40),h:h(4),fontSize:10,color:'8ABED4',align:'ctr',bold:true});
+  s1.text(sh.orderNum||'GH????-????',{x:x(30),y:y(51),w:w(40),h:h(12),fontSize:34,color:WHITE,align:'ctr',bold:true});
+  // Date & phone (last 4 only)
+  const meta=[];
+  if(sh.date) meta.push(sh.date);
+  if(last4) meta.push(`Phone: ${last4}`);
+  if(meta.length) s1.text(meta.join('   •   '),{x:0,y:y(69),w:W,h:h(6),fontSize:12,color:'7AACCC',align:'ctr'});
+  s1.text('Graduation Jacket Order System',{x:0,y:y(82),w:W,h:h(5),fontSize:12,color:'5E8AAA',align:'ctr'});
+
+  // ── SLIDE 2: SUMMARY
+  const s2=prs.addSlide();
+  s2.rect(0,0,W,H,LGRAY);
+  s2.rect(0,0,W,h(15),BLUE);
+  s2.rect(0,0,W,h(1.5),GOLD);
+  s2.text('Shared Data Summary',{x:x(2),y:y(2),w:w(70),h:h(7),fontSize:20,color:WHITE,bold:true,align:'l'});
+  s2.text('البيانات الأساسية المشتركة',{x:x(2),y:y(9),w:w(70),h:h(5),fontSize:13,color:'B0C8E0',align:'l'});
+  s2.text(`gharZah  |  ${sh.orderNum||''}`,{x:x(72),y:y(4),w:w(26),h:h(7),fontSize:11,color:GOLD,bold:true,align:'r'});
+  // Data box (5 fields, no phone)
+  s2.rect(x(2),y(17),w(42),h(62),WHITE);
+  s2.rect(x(2),y(17),w(42),h(6.5),'E8F1F8');
+  s2.text('Shared Jacket Data',{x:x(3),y:y(17.5),w:w(38),h:h(5.5),fontSize:10,color:BLUE,bold:true});
+  const dataFields=[
+    ['Body Color',   sh.bodyColor?`${sh.bodyColor} (${sh.bodyMat||'—'})`:'—'],
+    ['Sleeve Color', sh.slvColor?`${sh.slvColor} (${sh.slvMat||'—'})`:'—'],
+    ['Collar',       collarVal],
+    ['Date',         sh.date||'—'],
+    ['Order No.',    sh.orderNum||'—']
+  ];
+  dataFields.forEach(([en,v],i)=>{
+    const yy=y(24.5+i*8);
+    s2.text(en+':',{x:x(3),y:yy,w:w(36),h:h(3.2),fontSize:8,color:'7A9AB5',bold:true});
+    const isEmpty=(!v||v==='—');
+    s2.text(isEmpty?'—':v,{x:x(3),y:yy+h(3.3),w:w(38),h:h(4),fontSize:isEmpty?8:10,color:isEmpty?'AAAAAA':TEXT,bold:!isEmpty});
+  });
+  // Total cards
+  [[String(S.total),'Total / الإجمالي',BLUE],[String(totalBoys),'Boys / أولاد',DBLUE],[String(totalGirls),'Girls / بنات','7D3486']].forEach(([n,lbl,c],i)=>{
+    const bx=x(3+i*13);
+    s2.rect(bx,y(82),w(12),h(12),c);
+    s2.text(n,{x:bx,y:y(82),w:w(12),h:h(7.5),fontSize:26,color:WHITE,bold:true,align:'ctr'});
+    s2.text(lbl,{x:bx,y:y(89.5),w:w(12),h:h(4),fontSize:6,color:'DDDDDD',align:'ctr'});
+  });
+  // Size table
+  const tX=x(47),tW=w(51),rH=h(5);
+  const cX=[x(47),x(58),x(70),x(82)],cW=[w(11),w(12),w(12),w(12)];
+  s2.rect(tX,y(17),tW,rH,BLUE);
+  [['Size'],['Boys'],['Girls'],['Total']].forEach(([en],i)=>
+    s2.text(en,{x:cX[i],y:y(17),w:cW[i],h:rH,fontSize:10,color:WHITE,bold:true,align:'ctr'})
+  );
+  SIZES.forEach((sz,i)=>{
+    const b=sizeCounts[sz]?.boys||0,g=sizeCounts[sz]?.girls||0,t=b+g;
+    const ry=y(17)+rH*(i+1),rf=i%2===0?WHITE:LGRAY;
+    s2.rect(tX,ry,tW,rH,rf);
+    [sz,b?String(b):'—',g?String(g):'—',t?String(t):'—'].forEach((v,j)=>s2.text(v,{x:cX[j],y:ry,w:cW[j],h:rH,fontSize:10,color:j===1&&b?DBLUE:j===2&&g?'7D3486':t&&j===3?TEXT:'BBBBBB',bold:j===3&&!!t,align:'ctr'}));
+  });
+  const trY=y(17)+rH*11;
+  s2.rect(tX,trY,tW,rH,'E8F1F8');
+  ['Total',String(totalBoys),String(totalGirls),String(totalBoys+totalGirls)].forEach((v,j)=>s2.text(v,{x:cX[j],y:trY,w:cW[j],h:rH,fontSize:j===0?8:10,color:BLUE,bold:true,align:'ctr'}));
+  s2.rect(0,y(93),W,h(7),DBLUE);
+  s2.text(`gharZah  •  Order: ${sh.orderNum||''}  •  Date: ${sh.date||''}`,{x:0,y:y(94),w:W,h:h(5),fontSize:10,color:'AAAAAA',align:'ctr'});
+
+  // ── PER-JACKET SLIDES
+  for(let i=1;i<=S.total;i++){
+    const j=S.jackets[i]; if(!j) continue;
+    const jName=j.name||`Jacket ${i}`;
+
+    // Slide A: Embroidery Positions (left table + right diagram)
+    const sa=prs.addSlide();
+    sa.rect(0,0,W,H,WHITE);
+    sa.rect(0,0,W,h(16),BLUE);
+    sa.rect(0,0,W,h(1.5),GOLD);
+    sa.text(`Jacket ${i} of ${S.total}`,{x:x(2),y:y(2),w:w(72),h:h(7),fontSize:18,color:WHITE,bold:true,align:'l'});
+    sa.text(jName,{x:x(2),y:y(9),w:w(72),h:h(6),fontSize:14,color:GOLD,bold:true,align:'l'});
+    sa.text(`${i} / ${S.total}  |  ${sh.orderNum||''}`,{x:x(75),y:y(5),w:w(23),h:h(6),fontSize:11,color:'A8C4DC',align:'r'});
+    // Info bar
+    sa.rect(x(2),y(17),w(96),h(11),'F8F9FB');
+    const iLabels=[['Full Name'],['Type'],['Size'],['Notes']];
+    const iV=[jName,j.gender||'—',j.size||'—',j.notes||'—'],iW=[30,12,12,42];
+    let iX=x(2);
+    iLabels.forEach(([en],idx)=>{
+      const iw=w(iW[idx]);
+      sa.text(en,{x:iX+x(1),y:y(17.8),w:iw-x(2),h:h(3.2),fontSize:7,color:'7A9AB5',bold:true});
+      sa.text(iV[idx],{x:iX+x(1),y:y(21.5),w:iw-x(2),h:h(6),fontSize:idx===2?14:11,color:idx===2?BLUE:TEXT,bold:idx===2});
+      if(idx<3) sa.rect(iX+iw,y(18),x(0.15),h(9),'D0D0D0');
+      iX+=iw;
+    });
+
+    // Jacket diagram on the RIGHT side
+    if(diagDataURL) sa.image(diagDataURL,x(59),y(17),w(39),h(75));
+
+    // Positions header (left side only)
+    const completedCount=PPTX_POS.filter(p=>{const ps=j.positions[p]||{};return ps.img||ps.text||ps.note;}).length;
+    sa.rect(x(2),y(30),w(56),h(5.5),BLUE);
+    sa.text('Embroidery Positions',{x:x(3),y:y(30.3),w:w(38),h:h(5),fontSize:11,color:WHITE,bold:true,align:'l'});
+    sa.text(`${completedCount} / ${PPTX_POS.length}`,{x:x(42),y:y(30.3),w:w(14),h:h(5),fontSize:11,color:GOLD,bold:true,align:'r'});
+
+    // Table header row (4 columns: Position, Text, Image, Notes)
+    const pCX=[x(2),x(28),x(42),x(49)];
+    const pCW=[w(26),w(14),w(7), w(9)];
+    sa.rect(x(2),y(35.5),w(56),h(4),'E8F1F8');
+    [['Position — Name','l'],['Text / Name','l'],['Image','ctr'],['Notes','l']].forEach(([en,al],ci)=>{
+      sa.text(en,{x:pCX[ci],y:y(35.5),w:pCW[ci],h:h(4),fontSize:7.5,color:BLUE,bold:true,align:al});
+    });
+
+    // Table rows sorted 01–14 (13 second-to-last)
+    const ROW_H=h(3.7);
+    PPTX_POS.forEach((p,idx)=>{
+      const pos=j.positions[p]||{};
+      const has=!!(pos.img||pos.text||pos.note);
+      const ry=y(39.5)+idx*ROW_H,rf=idx%2===0?WHITE:'FAFAFA';
+      sa.rect(x(2),ry,w(56),ROW_H,rf);
+      sa.text(`${p} — ${posNames[p]||p}`,{x:pCX[0],y:ry,w:pCW[0],h:ROW_H,fontSize:7,color:has?DBLUE:DGRAY,bold:has});
+      sa.text(pos.text||'—',{x:pCX[1],y:ry,w:pCW[1],h:ROW_H,fontSize:7,color:pos.text?TEXT:'CCCCCC'});
+      sa.text(pos.img?'✓':'—',{x:pCX[2],y:ry,w:pCW[2],h:ROW_H,fontSize:pos.img?10:7,color:pos.img?GREEN:'CCCCCC',bold:!!pos.img,align:'ctr'});
+      sa.text(pos.note||'—',{x:pCX[3],y:ry,w:pCW[3],h:ROW_H,fontSize:6.5,color:pos.note?'444444':'CCCCCC'});
+    });
+    sa.rect(0,y(93),W,h(7),DBLUE);
+    sa.text(`gharZah  •  Order: ${sh.orderNum||''}  •  Date: ${sh.date||''}  •  Jacket ${i} of ${S.total}`,{x:0,y:y(94),w:W,h:h(5),fontSize:10,color:'AAAAAA',align:'ctr'});
+
+    // Slide B: Images grid
+    const posImgs=PPTX_POS.filter(p=>j.positions[p]?.img);
+    if(posImgs.length>0){
+      const sb=prs.addSlide();
+      sb.rect(0,0,W,H,WHITE);
+      sb.rect(0,0,W,h(15),DBLUE);
+      sb.rect(0,0,W,h(1.5),GOLD);
+      sb.text(`Embroidery Images — ${jName}`,{x:x(2),y:y(2),w:w(72),h:h(7),fontSize:17,color:WHITE,bold:true,align:'l'});
+      sb.text(`Jacket ${i}  |  ${sh.orderNum||''}`,{x:x(75),y:y(4),w:w(23),h:h(7),fontSize:11,color:'A8C4DC',align:'r'});
+      const iW2=w(22),iH2=h(37),gX=w(1),sX=x(2);
+      posImgs.forEach((p,idx)=>{
+        const col=idx%4,row=Math.floor(idx/4);
+        const ix=sX+col*(iW2+gX),iy=h(17)+row*(iH2+h(9));
+        const pos=j.positions[p];
+        sb.image(pos.img,ix,iy,iW2,iH2);
+        sb.rect(ix,iy+iH2,iW2,h(6),BLUE);
+        sb.text(`${p} — ${posNames[p]||''}${pos.text?' | '+pos.text:''}`,{x:ix,y:iy+iH2,w:iW2,h:h(6),fontSize:8.5,color:WHITE,bold:true,align:'ctr'});
+        if(pos.note) sb.text(pos.note,{x:ix,y:iy+iH2+h(6),w:iW2,h:h(4),fontSize:7.5,color:DGRAY,align:'ctr'});
+      });
+      sb.rect(0,y(93),W,h(7),DBLUE);
+      sb.text(`gharZah  •  Order: ${sh.orderNum||''}  •  Date: ${sh.date||''}  •  Images: Jacket ${i}`,{x:0,y:y(94),w:W,h:h(5),fontSize:10,color:'AAAAAA',align:'ctr'});
+    }
+  }
+
+  await prs.save(`gharZah_${sh.orderNum||'order'}.pptx`);
+}
+
+function buildPrintPage(){
+  const dateStr=new Date().toLocaleDateString('ar-SA',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  const sh=S.shared;
+  const SIZES=['XS','S','M','L','XL','2XL','3XL','4XL','5XL','6XL'];
+
+  // ── Count sizes
+  const sizeCounts={}; // {size:{boys:0,girls:0}}
+  SIZES.forEach(s=>sizeCounts[s]={boys:0,girls:0});
+  let totalBoys=0,totalGirls=0;
+  for(let i=1;i<=S.total;i++){
+    const j=S.jackets[i]; if(!j||!j.size) continue;
+    if(!sizeCounts[j.size]) sizeCounts[j.size]={boys:0,girls:0};
+    if(j.gender==='أولاد'){sizeCounts[j.size].boys++;totalBoys++;}
+    else if(j.gender==='بنات'){sizeCounts[j.size].girls++;totalGirls++;}
+  }
+
+  // ── Summary page
+  const collarVal=sh.collarType==='لونين'
+    ?`${sh.collarType}: ${sh.collarMain||'—'} + ${sh.collarStripe||'—'}`
+    :sh.collarType?`${sh.collarType}: ${sh.collarMain||'—'}`:'—';
+
+  const sizeRows=SIZES.map(s=>{
+    const b=sizeCounts[s]?.boys||0, g=sizeCounts[s]?.girls||0, t=b+g;
+    return `<tr>
+      <td><strong>${s}</strong></td>
+      <td class="${b?'':'zero'}">${b||'—'}</td>
+      <td class="${g?'':'zero'}">${g||'—'}</td>
+      <td class="tot">${t||'—'}</td>
+    </tr>`;
+  }).join('');
+
+  const summaryHtml=`
+  <div class="summary-print-page">
+    <div class="spp-header">
+      <div>
+        <div class="spp-title-ar">ملخص طلبية جاكيتات التخرج</div>
+        <div class="spp-title-en">Graduation Jacket Order Summary</div>
+      </div>
+      <div class="spp-store">متجر غرزة ✦ Matjar Gharzah</div>
+    </div>
+    <div class="spp-body">
+      <div class="spp-two">
+        <!-- Left: shared data -->
+        <div>
+          <div class="spp-sec-title"><span class="sst-ar">البيانات الأساسية المشتركة</span><span class="sst-en">Shared Data</span></div>
+          <div class="spp-field" style="margin-bottom:8px">
+            <div class="sf-lbl"><span class="sf-ar">لون الجسم</span><span class="sf-en">Body Color</span></div>
+            <div class="sf-val">${sh.bodyColor||'—'} <span style="font-size:.7rem;color:var(--muted);font-weight:600">${sh.bodyMat||''}</span></div>
+          </div>
+          <div class="spp-field" style="margin-bottom:8px">
+            <div class="sf-lbl"><span class="sf-ar">لون الأكمام</span><span class="sf-en">Sleeve Color</span></div>
+            <div class="sf-val">${sh.slvColor||'—'} <span style="font-size:.7rem;color:var(--muted);font-weight:600">${sh.slvMat||''}</span></div>
+          </div>
+          <div class="spp-field">
+            <div class="sf-lbl"><span class="sf-ar">الرقبة / نهاية الأكمام</span><span class="sf-en">Collar &amp; Cuffs</span></div>
+            <div class="sf-val" style="font-size:.82rem">${collarVal}</div>
+          </div>
+          <div class="spp-totals" style="margin-top:14px">
+            <div class="spp-tot spp-all"><div class="tn">${S.total}</div><div class="tl">إجمالي الجاكيتات / Total</div></div>
+            <div class="spp-tot spp-boys"><div class="tn">${totalBoys}</div><div class="tl">👦 أولاد / Boys</div></div>
+            <div class="spp-tot spp-girls"><div class="tn">${totalGirls}</div><div class="tl">👧 بنات / Girls</div></div>
+          </div>
+        </div>
+        <!-- Right: size table -->
+        <div>
+          <div class="spp-sec-title"><span class="sst-ar">جدول المقاسات</span><span class="sst-en">Size Distribution</span></div>
+          <div class="spp-table-wrap"><table class="spp-table">
+            <thead><tr>
+              <th>المقاس / Size</th>
+              <th>👦 أولاد</th>
+              <th>👧 بنات</th>
+              <th>الإجمالي</th>
+            </tr></thead>
+            <tbody>${sizeRows}</tbody>
+            <tfoot><tr>
+              <td class="tot"><strong>المجموع</strong></td>
+              <td class="tot">${totalBoys}</td>
+              <td class="tot">${totalGirls}</td>
+              <td class="tot">${totalBoys+totalGirls}</td>
+            </tr></tfoot>
+          </table></div>
+        </div>
+      </div>
+    </div>
+    <div class="spp-footer">📅 ${dateStr} &nbsp;|&nbsp; متجر غرزة 🎓</div>
+  </div>`;
+
+  // ── Individual jacket pages
+  let jacketHtml='';
+  for(let i=1;i<=S.total;i++){
+    const j=S.jackets[i]; if(!j) continue;
+    const gBadge=j.gender==='أولاد'?`<span class="badge b-boy">👦 أولاد</span>`:j.gender==='بنات'?`<span class="badge b-girl">👧 بنات</span>`:'—';
+    const pgHtml=Object.entries(POS_GROUPS).map(([grp,positions])=>{
+      const titles={front:{ar:'الأمام',en:'Front'},back:{ar:'الخلف',en:'Back'},right:{ar:'الكم الأيمن',en:'Right Sleeve'},left:{ar:'الكم الأيسر',en:'Left Sleeve'},inside:{ar:'داخل الجاكيت',en:'Inside Jacket'}};
+      const t=titles[grp];
+      const items=positions.map(pos=>{
+        const p=j.positions[pos.n]||{};
+        const imgHtml=p.img?`<img src="${p.img}" alt="${pos.n}">`:(p.text?`<div class="no-img" style="background:#E5EAF4;color:#112B4E;font-size:.75rem;font-weight:800;padding:4px">${p.text}</div>`:`<div class="no-img">—</div>`);
+        return `<div class="jpc-pos-item">
+          <div class="jpi-badge">${pos.n}</div>
+          <div class="jpi-img">${imgHtml}</div>
+          <div>
+            <div style="font-size:.65rem;font-weight:700;color:var(--accent);display:flex;justify-content:space-between;margin-bottom:3px"><span>${pos.ar}</span><span style="color:var(--muted);font-weight:400">${pos.en}</span></div>
+            ${p.text&&!p.img?`<div style="font-size:.7rem;font-weight:700;color:#0A1E37;margin-bottom:3px">✏️ ${p.text}</div>`:''}
+            <div class="jpi-note">${p.note||'<span style="color:#bbb">—</span>'}</div>
+          </div>
+        </div>`;
+      }).join('');
+      return `<div class="jpc-pg"><div class="jpc-pg-hdr"><span class="pgh-ar">${t.ar}</span><span class="pgh-en">${t.en}</span></div><div class="jpc-pg-body">${items}</div></div>`;
+    }).join('');
+
+    jacketHtml+=`
+    <div class="jacket-print-card">
+      <div class="jpc-header">
+        <div><div class="jpc-num">الجاكيت رقم ${i}</div><div class="jpc-num-en">Jacket #${i}</div></div>
+        <div class="jpc-store">متجر غرزة ✦ Matjar Gharzah</div>
+      </div>
+      <div class="jpc-body">
+        <div class="jpc-section-title"><span class="jst-ar">البيانات الخاصة</span><span class="jst-en">Individual Data</span></div>
+        <div class="jpc-info-grid" style="grid-template-columns:repeat(3,1fr)">
+          <div class="jpc-field"><div class="jf-row"><span class="jf-ar">الاسم</span><span class="jf-en">Name</span></div><div class="jf-val">${j.name||'—'}</div></div>
+          <div class="jpc-field"><div class="jf-row"><span class="jf-ar">النوع</span><span class="jf-en">Type</span></div><div class="jf-val">${gBadge}</div></div>
+          <div class="jpc-field"><div class="jf-row"><span class="jf-ar">المقاس</span><span class="jf-en">Size</span></div><div class="jf-val">${j.size||'—'}</div></div>
+        </div>
+        <div class="jpc-section-title" style="margin-top:12px">
+          <span class="jst-ar">مواضع التطريز</span><span class="jst-en">Embroidery Positions</span>
+          <span style="font-size:.6rem;color:rgba(255,255,255,.6);font-weight:400">${sh.bodyColor||''} ${sh.bodyMat?'/ '+sh.bodyMat:''} | ${sh.slvColor||''}</span>
+        </div>
+        <div class="jpc-pos-groups">${pgHtml}</div>
+      </div>
+      <div class="jpc-footer">📅 ${dateStr} &nbsp;|&nbsp; #${i} of ${S.total} &nbsp;|&nbsp; ${sh.bodyColor||'—'} / ${sh.slvColor||'—'}</div>
+    </div>`;
+  }
+
+  document.getElementById('print-page').innerHTML=summaryHtml+jacketHtml;
+}
+</script>
+</body>
+</html>
